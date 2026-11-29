@@ -1,45 +1,45 @@
 [
  {
   "id": "h1",
-  "date": "Sat 28 Nov 2026",
-  "kind": "news",
-  "game": "One Piece",
-  "importance": "High",
-  "title": "Next One Piece sets are on Bandai's English page: EB-06 on 29 Jan, OP-19 on 5 Mar 2027",
-  "detail": "Official English products page lists EB-06 East Blue (29 Jan 2027) and OP-19 Come In, World (5 Mar 2027, pre-release 26 Feb), both $4.99 a pack; also PEB-01 Premium Extra Booster on 23 Apr 2027 ($7.99 a pack). Japan is a day earlier for EB-06 (30 Jan) and OP-19 (27 Feb) per a Samurai Sword Tokyo article citing Bandai's Japanese page, not checked directly. No French dates yet.",
-  "source": "Bandai One Piece Card Game (official, EN)",
-  "url": "https://en.onepiece-cardgame.com/products/"
- },
- {
-  "id": "h2",
-  "date": "Sat 28 Nov 2026",
+  "date": "Sun 29 Nov 2026",
   "kind": "event",
   "game": "Both",
   "importance": "",
-  "title": "Today: Pokémon Regional Stuttgart and One Piece Regional Alicante",
-  "detail": "Both are listed for today. Results are not out yet; Limitless's latest Pokémon result is still Chiba (22 Nov). Next weekend: Las Vegas (Pokémon) and Munich, Utrecht, Peoria, Santiago and Mexico City (One Piece).",
+  "title": "Stuttgart (Pokémon) and Alicante (One Piece) played yesterday; results not out yet",
+  "detail": "Limitless still lists Chiba (22 Nov, Hiromu Sasaki) as its latest Pokémon result and the One Piece list has nothing recent. Winners unconfirmed. Next weekend: Las Vegas (Pokémon) and Munich, Utrecht, Peoria, Santiago and Mexico City (One Piece).",
   "source": "Limitless TCG",
   "url": "https://limitlesstcg.com/tournaments"
  },
  {
+  "id": "h2",
+  "date": "Sun 29 Nov 2026",
+  "kind": "news",
+  "game": "One Piece",
+  "importance": "",
+  "title": "Official English page also lists ST-37 and ST-38 starter decks for 18 Dec",
+  "detail": "ST-37 The Desert Princess and the Pirates and ST-38 Baroque Works, both 18 Dec 2026 ($16.99 for ST-38, ST-37 price not shown), plus Official Card Sleeves 17 ($10). EB-06 (29 Jan), OP-19 (5 Mar) and PEB-01 (23 Apr) dates unchanged. No French dates yet.",
+  "source": "Bandai One Piece Card Game (official, EN)",
+  "url": "https://en.onepiece-cardgame.com/products/"
+ },
+ {
   "id": "h3",
-  "date": "Sat 28 Nov 2026",
+  "date": "Sun 29 Nov 2026",
   "kind": "news",
   "game": "Pokémon",
   "importance": "",
-  "title": "Aura Seeker (ME7): still no official page found",
-  "detail": "One source (Nerdsnack) says it was out in Japan on 27 Nov and The Pokémon Company has not announced an English release; others (Wargamer, Zatu) say the Mega Lucario Z set is not official yet. English name Flowing Fists and early 2027 are fan-site reports. Treat date and name as unconfirmed. No prices found yet.",
+  "title": "Aura Seeker (ME7): Japan release was 27 Nov; English date still unannounced",
+  "detail": "PokeGuardian reported the official reveal and a 27 Nov 2026 Japan release; Nerdsnack says no English release is announced. I found no confirmation of the launch itself and no prices. English name and timing remain unconfirmed.",
   "source": "Nerdsnack",
   "url": "https://nerdsnack.com/?p=11530"
  },
  {
   "id": "h4",
-  "date": "Sat 28 Nov 2026",
+  "date": "Sun 29 Nov 2026",
   "kind": "news",
   "game": "Both",
   "importance": "",
   "title": "Réunion shops: nothing new",
-  "detail": "Miyata Kard Market: no OP-18 or Aura Seeker product listed; 30e Anniversaire Elite Trainer Box and EV03 boosters sold out, no restock date. Sortilèges' home page shows a generic pre-order section with no products named. No price-mover check today (collection file has no TCGdex ids).",
+  "detail": "Miyata Kard Market: 30e Anniversaire Elite Trainer Box (€99.99) and EV03 booster (€8.99) still sold out; no One Piece products listed, no pre-order items shown. Other shops and price movers not checked today.",
   "source": "Miyata Kard Market",
   "url": "https://www.miyatakardmarket.re"
  }
