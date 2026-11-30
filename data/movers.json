@@ -4,9 +4,9 @@
   "game": "Pokémon",
   "item": "Mew ex 152 SIR (30th Celebration)",
   "language": "All",
-  "change": "−7%",
-  "price": "€76.60 (≈ Rs 3,930)",
-  "why": "7-day €77.05 vs 30-day €82.61 (trend €76.60). Slide continues, slowly.",
+  "change": "−12%",
+  "price": "€68.73 (≈ Rs 3,529)",
+  "why": "7-day €68.76 vs 30-day €78.33 (trend €68.73, Cardmarket via TCGdex, 29 Nov). Last week €76.60: the slide is faster now.",
   "url": "https://api.tcgdex.net/v2/en/cards/30th-152"
  },
  {
@@ -14,40 +14,40 @@
   "game": "Pokémon",
   "item": "Mewtwo ex 151 SIR (30th Celebration)",
   "language": "All",
-  "change": "−8%",
-  "price": "€41.40 (≈ Rs 2,124)",
-  "why": "7-day €41.56 vs 30-day €45.11.",
+  "change": "−15%",
+  "price": "€35.84 (≈ Rs 1,840)",
+  "why": "7-day €35.37 vs 30-day €41.77 (trend €35.84, Cardmarket via TCGdex, 29 Nov).",
   "url": "https://api.tcgdex.net/v2/en/cards/30th-151"
  },
  {
-  "id": "m-greninja",
+  "id": "m-pikachu",
   "game": "Pokémon",
-  "item": "Greninja ex 148 (30th Celebration)",
+  "item": "Pikachu ex 150 (30th Celebration)",
   "language": "All",
-  "change": "−9%",
-  "price": "€14.81 (≈ Rs 760)",
-  "why": "7-day €14.92 vs 30-day €16.36.",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-148"
+  "change": "−16%",
+  "price": "€39.72 (≈ Rs 2,039)",
+  "why": "7-day €38.92 vs 30-day €46.40 (trend €39.72, Cardmarket via TCGdex, 29 Nov).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-150"
  },
  {
-  "id": "m-meowth",
+  "id": "m-gengar",
   "game": "Pokémon",
-  "item": "Meowth 144 (30th Celebration)",
+  "item": "Gengar ex 154 SIR (30th Celebration)",
   "language": "All",
-  "change": "−18%",
-  "price": "€4.11 (≈ Rs 211)",
-  "why": "7-day €4.27 vs 30-day €5.23. Cheap card; the euros are small.",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-144"
+  "change": "−12%",
+  "price": "€54.58 (≈ Rs 2,802)",
+  "why": "7-day €53.46 vs 30-day €60.88 (trend €54.58, Cardmarket via TCGdex, 29 Nov).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-154"
  },
  {
-  "id": "m-maushold",
+  "id": "m-jirachi",
   "game": "Pokémon",
-  "item": "Maushold 146 (30th Celebration)",
+  "item": "Jirachi ex 155 SIR (30th Celebration)",
   "language": "All",
-  "change": "−20%",
-  "price": "€3.75 (≈ Rs 192)",
-  "why": "7-day €3.85 vs 30-day €4.83. Small euros.",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-146"
+  "change": "−13%",
+  "price": "€25.96 (≈ Rs 1,333)",
+  "why": "7-day €25.66 vs 30-day €29.34 (trend €25.96, Cardmarket via TCGdex, 29 Nov).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-155"
  },
  {
   "id": "m-sylveon",
@@ -55,48 +55,88 @@
   "item": "Sylveon ex 153 (30th Celebration)",
   "language": "All",
   "change": "−8%",
-  "price": "€29.07 (≈ Rs 1,491)",
-  "why": "7-day €28.68 vs 30-day €31.30.",
+  "price": "€26.58 (≈ Rs 1,365)",
+  "why": "7-day €27.65 vs 30-day €30.18 (trend €26.58, Cardmarket via TCGdex, 29 Nov).",
   "url": "https://api.tcgdex.net/v2/en/cards/30th-153"
  },
  {
-  "id": "m-jirachi",
+  "id": "m-greninja",
   "game": "Pokémon",
-  "item": "Jirachi ex 155 SIR (30th Celebration)",
+  "item": "Greninja ex 148 (30th Celebration)",
   "language": "All",
-  "change": "−4%",
-  "price": "€29.52 (≈ Rs 1,514)",
-  "why": "7-day €29.68 vs 30-day €30.92: flattening.",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-155"
- },
- {
-  "id": "m-gengar",
-  "game": "Pokémon",
-  "item": "Gengar ex 154 SIR (30th Celebration)",
-  "language": "All",
-  "change": "−3%",
-  "price": "€60.72 (≈ Rs 3,115)",
-  "why": "7-day €61.79 vs 30-day €63.93: nearly flat.",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-154"
+  "change": "−13%",
+  "price": "€13.06 (≈ Rs 671)",
+  "why": "7-day €13.24 vs 30-day €15.24 (trend €13.06, Cardmarket via TCGdex, 29 Nov).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-148"
  },
  {
   "id": "m-darkrai",
   "game": "Pokémon",
   "item": "Mega Darkrai ex 116 SIR (Pitch Black)",
   "language": "All",
-  "change": "+6%",
-  "price": "€183.58 (≈ Rs 9,418)",
-  "why": "7-day €188.96 vs 30-day €178.59: the one chase card going up. Trend €183.58.",
+  "change": "−11%",
+  "price": "€162.79 (≈ Rs 8,358)",
+  "why": "7-day €152.56 vs 30-day €172.05 (trend €162.79, Cardmarket via TCGdex, 29 Nov). Last week €183.58 and +6%: the one riser has turned over.",
   "url": "https://api.tcgdex.net/v2/en/cards/me05-116"
+ },
+ {
+  "id": "m-morpeko",
+  "game": "Pokémon",
+  "item": "Morpeko ex 117 (Pitch Black)",
+  "language": "All",
+  "change": "+7%",
+  "price": "€55.84 (≈ Rs 2,867)",
+  "why": "7-day €52.03 vs 30-day €48.54 (trend €55.84, Cardmarket via TCGdex, 29 Nov). Going up while the rest of Pitch Black falls.",
+  "url": "https://api.tcgdex.net/v2/en/cards/me05-117"
+ },
+ {
+  "id": "m-op17",
+  "game": "One Piece",
+  "item": "OP-17 booster box (Japanese)",
+  "language": "JP",
+  "change": "−30%",
+  "price": "$82",
+  "why": "Median dated 29 Nov; last week −15%. Falling fast now OP-18 is out. (opboxindex, 30 Nov).",
+  "url": "https://opboxindex.com/"
  },
  {
   "id": "m-op05",
   "game": "One Piece",
   "item": "OP-05 booster box (Japanese)",
   "language": "JP",
-  "change": "−8%",
-  "price": "$194",
-  "why": "eBay sold median to 20 Nov, down from +22% last week to −7.6% over four weeks: the spike is fading. Don't chase.",
+  "change": "−23%",
+  "price": "$162",
+  "why": "Median dated 23 Nov; the spike two weeks ago ($213) is gone. (opboxindex, 30 Nov).",
+  "url": "https://opboxindex.com/"
+ },
+ {
+  "id": "m-op09",
+  "game": "One Piece",
+  "item": "OP-09 booster box (Japanese)",
+  "language": "JP",
+  "change": "−17%",
+  "price": "$105",
+  "why": "Median dated 29 Nov; last week −14%. (opboxindex, 30 Nov).",
+  "url": "https://opboxindex.com/"
+ },
+ {
+  "id": "m-prb01",
+  "game": "One Piece",
+  "item": "PRB-01 booster box (Japanese)",
+  "language": "JP",
+  "change": "−27%",
+  "price": "$110",
+  "why": "Median dated 20 Nov. Thin sales, treat with caution. (opboxindex, 30 Nov).",
+  "url": "https://opboxindex.com/"
+ },
+ {
+  "id": "m-eb02",
+  "game": "One Piece",
+  "item": "EB-02 booster box (Japanese)",
+  "language": "JP",
+  "change": "+18%",
+  "price": "$159",
+  "why": "Median dated 10 Nov, three weeks old. Thin sales; ignore. (opboxindex, 30 Nov).",
   "url": "https://opboxindex.com/"
  },
  {
@@ -106,37 +146,17 @@
   "language": "JP",
   "change": "+15%",
   "price": "$100",
-  "why": "Median dated 13 Nov, so a bit old.",
+  "why": "Median dated 13 Nov, old. Ignore. (opboxindex, 30 Nov).",
   "url": "https://opboxindex.com/"
  },
  {
-  "id": "m-op17",
+  "id": "m-op18",
   "game": "One Piece",
-  "item": "OP-17 booster box (Japanese)",
+  "item": "OP-18 booster box (Japanese)",
   "language": "JP",
-  "change": "−15%",
-  "price": "$100",
-  "why": "Median dated 22 Nov, last week −13%. Still falling now OP-18 is out.",
-  "url": "https://opboxindex.com/"
- },
- {
-  "id": "m-op09",
-  "game": "One Piece",
-  "item": "OP-09 booster box (Japanese)",
-  "language": "JP",
-  "change": "−14%",
-  "price": "$109",
-  "why": "Median dated 21 Nov; last week −23%.",
-  "url": "https://opboxindex.com/"
- },
- {
-  "id": "m-eb02",
-  "game": "One Piece",
-  "item": "EB-02 booster box (language not labelled)",
-  "language": "JP",
-  "change": "+18%",
-  "price": "$159",
-  "why": "Median dated 10 Nov. Same site showed $100 and −26% two weeks ago, so thin sales. Don't trade on it.",
+  "change": "n/a",
+  "price": "$85",
+  "why": "First price on opboxindex (median 29 Nov), no four-week change yet. Below OP-13 ($126) and OP-11/12 ($120).",
   "url": "https://opboxindex.com/"
  }
 ]

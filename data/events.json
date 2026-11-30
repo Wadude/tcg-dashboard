@@ -1,16 +1,5 @@
 [
  {
-  "id": "pk-nice",
-  "game": "Pokémon",
-  "name": "Regional Nice",
-  "date": "2026-10-17",
-  "when": "17 Oct 2026",
-  "location": "France",
-  "status": "Done",
-  "result": "Luc Gantner, Ogerpon / Clefairy with Mega Kangaskhan ex (2,336 players). Maxime Launay (FR) second with Dhelmise / Banette.",
-  "url": "https://limitlesstcg.com/tournaments/582"
- },
- {
   "id": "pk-puebla",
   "game": "Pokémon",
   "name": "Regional Puebla",
@@ -106,7 +95,7 @@
   "when": "Sat 28 Nov 2026",
   "location": "Germany",
   "status": "Done",
-  "result": "Played 28 Nov. Results not found yet (not on Limitless as of 29 Nov). Unconfirmed.",
+  "result": "Played 28–29 Nov. Still no result on Limitless as of 30 Nov (its list ends 22 Nov). Unconfirmed.",
   "url": "https://limitlesstcg.com/tournaments/upcoming"
  },
  {
@@ -117,7 +106,7 @@
   "when": "Sat 28 Nov 2026",
   "location": "Spain",
   "status": "Done",
-  "result": "Played 28 Nov. Results not found yet (not on Limitless as of 29 Nov). Unconfirmed.",
+  "result": "Played 28 Nov. No result found: Limitless One Piece list still ends 26 Jul. Unconfirmed.",
   "url": "https://onepiece.limitlesstcg.com/tournaments/upcoming"
  },
  {
