@@ -1,46 +1,13 @@
 [
  {
   "id": "h1",
-  "date": "Sun 29 Nov 2026",
-  "kind": "event",
+  "date": "Mon 30 Nov 2026",
+  "kind": "news",
   "game": "Both",
   "importance": "",
-  "title": "Stuttgart (Pokémon) and Alicante (One Piece) played yesterday; results not out yet",
-  "detail": "Limitless still lists Chiba (22 Nov, Hiromu Sasaki) as its latest Pokémon result and the One Piece list has nothing recent. Winners unconfirmed. Next weekend: Las Vegas (Pokémon) and Munich, Utrecht, Peoria, Santiago and Mexico City (One Piece).",
+  "title": "Quiet day",
+  "detail": "Nothing new since yesterday. Limitless still shows Chiba (22 Nov) as the latest Pokémon result, so Stuttgart (28 Nov) is unconfirmed; the One Piece list has nothing after July, so Alicante is unconfirmed. Miyata Kard Market: 30e Anniversaire ETB and EV03 booster still sold out, no One Piece items. EB-06 (29 Jan) and OP-19 (5 Mar) dates unchanged; no card lists revealed yet. Next weekend: Las Vegas (Pokémon), Munich/Utrecht/Peoria and more (One Piece).",
   "source": "Limitless TCG",
   "url": "https://limitlesstcg.com/tournaments"
- },
- {
-  "id": "h2",
-  "date": "Sun 29 Nov 2026",
-  "kind": "news",
-  "game": "One Piece",
-  "importance": "",
-  "title": "Official English page also lists ST-37 and ST-38 starter decks for 18 Dec",
-  "detail": "ST-37 The Desert Princess and the Pirates and ST-38 Baroque Works, both 18 Dec 2026 ($16.99 for ST-38, ST-37 price not shown), plus Official Card Sleeves 17 ($10). EB-06 (29 Jan), OP-19 (5 Mar) and PEB-01 (23 Apr) dates unchanged. No French dates yet.",
-  "source": "Bandai One Piece Card Game (official, EN)",
-  "url": "https://en.onepiece-cardgame.com/products/"
- },
- {
-  "id": "h3",
-  "date": "Sun 29 Nov 2026",
-  "kind": "news",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Aura Seeker (ME7): Japan release was 27 Nov; English date still unannounced",
-  "detail": "PokeGuardian reported the official reveal and a 27 Nov 2026 Japan release; Nerdsnack says no English release is announced. I found no confirmation of the launch itself and no prices. English name and timing remain unconfirmed.",
-  "source": "Nerdsnack",
-  "url": "https://nerdsnack.com/?p=11530"
- },
- {
-  "id": "h4",
-  "date": "Sun 29 Nov 2026",
-  "kind": "news",
-  "game": "Both",
-  "importance": "",
-  "title": "Réunion shops: nothing new",
-  "detail": "Miyata Kard Market: 30e Anniversaire Elite Trainer Box (€99.99) and EV03 booster (€8.99) still sold out; no One Piece products listed, no pre-order items shown. Other shops and price movers not checked today.",
-  "source": "Miyata Kard Market",
-  "url": "https://www.miyatakardmarket.re"
  }
 ]
