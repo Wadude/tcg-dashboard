@@ -1,57 +1,13 @@
 [
  {
   "id": "h1",
-  "date": "Tue 1 Dec 2026",
-  "kind": "event",
-  "game": "Pokémon",
-  "importance": "Medium",
-  "title": "Stuttgart Regional result is in",
-  "detail": "Leander Andreichuk won Regional Stuttgart (28 Nov, 2,698 players); Ye Wang Chen was 2nd and Julian Patz 3rd. Deck not checked yet.",
-  "source": "Limitless TCG",
-  "url": "https://limitlesstcg.com/tournaments/586"
- },
- {
-  "id": "h2",
-  "date": "Tue 1 Dec 2026",
+  "date": "Wed 2 Dec 2026",
   "kind": "news",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Unova Heavy Hitters box lands Friday 4 Dec (US)",
-  "detail": "Premium Collection, US retail price $59.99 (about €52, not converted at today's rate): promo foils of Zekrom ex, Reshiram ex, Victini and Zoroark, an oversize Kyurem ex, six Black Bolt and six White Flare boosters. US date: no French date or price found, so unconfirmed for Réunion.",
-  "source": "ICv2",
-  "url": "https://icv2.com/articles/news/view/63405/pokemon-tcg-unova-heavy-hitters-premium-collection-incoming"
- },
- {
-  "id": "h3",
-  "date": "Tue 1 Dec 2026",
-  "kind": "news",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Two more 30th Celebration products also due 4 Dec (US)",
-  "detail": "Pokémon announced two extra 30th Celebration products for US retail on 4 Dec. French availability not confirmed.",
-  "source": "ICv2",
-  "url": "https://icv2.com/articles/news/view/63260/new-pokemon-tcg-30th-celebration-products-announced"
- },
- {
-  "id": "h4",
-  "date": "Tue 1 Dec 2026",
-  "kind": "event",
   "game": "Both",
   "importance": "",
-  "title": "This weekend: Las Vegas, Munich, Utrecht, Peoria",
-  "detail": "Pokémon Regional Las Vegas (Sat 5 Dec) and One Piece Regionals Munich/Utrecht and Peoria/Santiago/Mexico City (5–6 Dec). One Piece results on Limitless still stop at EB-05/OP-18 listings, so Alicante and other November One Piece results remain unconfirmed.",
-  "source": "Limitless TCG",
-  "url": "https://onepiece.limitlesstcg.com/tournaments"
- },
- {
-  "id": "h5",
-  "date": "Tue 1 Dec 2026",
-  "kind": "news",
-  "game": "One Piece",
-  "importance": "",
-  "title": "OP-19 and EB-06 dates unchanged",
-  "detail": "EB-06 East Blue: 29 Jan 2027 (EN, $4.99 a pack; JP 30 Jan). OP-19 Come In, World: 5 Mar 2027 (EN; JP 27 Feb). No card lists or chase cards from the official pages yet; one third-party site mentions a new Egghead leader, which is unconfirmed.",
-  "source": "ICv2",
-  "url": "https://icv2.com/articles/news/view/62717/bandai-will-release-new-one-piece-cg-booster-set"
+  "title": "Quiet day",
+  "detail": "Nothing new confirmed since yesterday. Searches found no new Pokémon or One Piece announcements, the Sortilèges site lists no named new products or pre-orders, and Limitless's One Piece results page still shows nothing after July, so Alicante stays unconfirmed. Coming up: Pokémon Regional Las Vegas (Sat 5 Dec), One Piece Regionals Munich/Utrecht and Peoria/Santiago/Mexico City (5–6 Dec), Store Treasure Cups 4–20 Dec.",
+  "source": "One Piece Card Game official site",
+  "url": "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html"
  }
 ]
