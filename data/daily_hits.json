@@ -1,13 +1,13 @@
 [
  {
   "id": "h1",
-  "date": "Wed 2 Dec 2026",
+  "date": "Thu 3 Dec 2026",
   "kind": "news",
   "game": "Both",
   "importance": "",
   "title": "Quiet day",
-  "detail": "Nothing new confirmed since yesterday. Searches found no new Pokémon or One Piece announcements, the Sortilèges site lists no named new products or pre-orders, and Limitless's One Piece results page still shows nothing after July, so Alicante stays unconfirmed. Coming up: Pokémon Regional Las Vegas (Sat 5 Dec), One Piece Regionals Munich/Utrecht and Peoria/Santiago/Mexico City (5–6 Dec), Store Treasure Cups 4–20 Dec.",
-  "source": "One Piece Card Game official site",
-  "url": "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html"
+  "detail": "Nothing new confirmed since yesterday. The newest official One Piece news is still the ban list notice of 17 Nov, and the latest Pokémon TCG items (Flowing Fists on 6 Feb 2027, Pokémon Day 2027 Collection on 29 Jan 2027) were already known. Only a China-only Pikachu gift box is dated 4 Dec. Price moves were not re-checked today. Coming up: Pokémon Regional Las Vegas (Sat 5 Dec), One Piece Regionals Munich/Utrecht and Peoria/Santiago/Mexico City (5–6 Dec), Store Treasure Cups through 20 Dec.",
+  "source": "One Piece Card Game official news",
+  "url": "https://en.onepiece-cardgame.com/news/?category=news"
  }
 ]
