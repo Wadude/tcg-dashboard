@@ -1,13 +1,35 @@
 [
  {
   "id": "h1",
-  "date": "Thu 3 Dec 2026",
+  "date": "Fri 4 Dec 2026",
   "kind": "news",
+  "game": "Pokémon",
+  "importance": "Medium",
+  "title": "Unova Heavy Hitters Premium Collection hits US retail today",
+  "detail": "Dated 4 Dec 2026 (US retail): 6 Black Bolt + 6 White Flare boosters, foil promos Zekrom ex, Reshiram ex, Victini, Zoroark, an oversize Kyurem ex and a TCG Live code, US$59.99. ICv2 also lists 30th Celebration ex Tins (US$21.99) and a 30th Celebration Binder Collection (US$31.99) for the same date, but a search snippet only; unconfirmed, and French availability is not confirmed.",
+  "source": "ICv2",
+  "url": "https://icv2.com/articles/news/view/63405/pokemon-tcg-unova-heavy-hitters-premium-collection-incoming"
+ },
+ {
+  "id": "h2",
+  "date": "Fri 4 Dec 2026",
+  "kind": "event",
   "game": "Both",
   "importance": "",
-  "title": "Quiet day",
-  "detail": "Nothing new confirmed since yesterday. The newest official One Piece news is still the ban list notice of 17 Nov, and the latest Pokémon TCG items (Flowing Fists on 6 Feb 2027, Pokémon Day 2027 Collection on 29 Jan 2027) were already known. Only a China-only Pikachu gift box is dated 4 Dec. Price moves were not re-checked today. Coming up: Pokémon Regional Las Vegas (Sat 5 Dec), One Piece Regionals Munich/Utrecht and Peoria/Santiago/Mexico City (5–6 Dec), Store Treasure Cups through 20 Dec.",
-  "source": "One Piece Card Game official news",
-  "url": "https://en.onepiece-cardgame.com/news/?category=news"
+  "title": "This weekend: Pokémon Regional Las Vegas, One Piece Regionals",
+  "detail": "Pokémon Regional Las Vegas is Sat 5 Dec; One Piece Regionals run 5–6 Dec (dates from yesterday's check, not re-verified). Store Treasure Cup December 2026 info was updated on the official One Piece store site. Results will be added once published; Limitless's One Piece list has lagged for weeks, so One Piece results may stay unconfirmed.",
+  "source": "OnePiece.gg",
+  "url": "https://onepiece.gg/store-treasure-cup-december-2026-has-been-updated/"
+ },
+ {
+  "id": "h3",
+  "date": "Fri 4 Dec 2026",
+  "kind": "news",
+  "game": "One Piece",
+  "importance": "",
+  "title": "No new official One Piece announcement; Japan starter decks 19 Dec (unconfirmed)",
+  "detail": "The official site's newest notice is still the 17 Nov banned/restricted addition. A third-party Japanese release calendar lists two One Piece starter decks for 19 Dec in Japan; not confirmed on the official site. Price moves were not re-checked today.",
+  "source": "Samurai Sword Tokyo release calendar",
+  "url": "https://samuraiswordtokyo.com/id/blogs/news/japanese-tcg-release-calendar-december-2026"
  }
 ]
