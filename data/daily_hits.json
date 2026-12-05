@@ -1,35 +1,35 @@
 [
  {
   "id": "h1",
-  "date": "Fri 4 Dec 2026",
-  "kind": "news",
-  "game": "Pokémon",
-  "importance": "Medium",
-  "title": "Unova Heavy Hitters Premium Collection hits US retail today",
-  "detail": "Dated 4 Dec 2026 (US retail): 6 Black Bolt + 6 White Flare boosters, foil promos Zekrom ex, Reshiram ex, Victini, Zoroark, an oversize Kyurem ex and a TCG Live code, US$59.99. ICv2 also lists 30th Celebration ex Tins (US$21.99) and a 30th Celebration Binder Collection (US$31.99) for the same date, but a search snippet only; unconfirmed, and French availability is not confirmed.",
-  "source": "ICv2",
-  "url": "https://icv2.com/articles/news/view/63405/pokemon-tcg-unova-heavy-hitters-premium-collection-incoming"
- },
- {
-  "id": "h2",
-  "date": "Fri 4 Dec 2026",
+  "date": "Sat 5 Dec 2026",
   "kind": "event",
   "game": "Both",
   "importance": "",
-  "title": "This weekend: Pokémon Regional Las Vegas, One Piece Regionals",
-  "detail": "Pokémon Regional Las Vegas is Sat 5 Dec; One Piece Regionals run 5–6 Dec (dates from yesterday's check, not re-verified). Store Treasure Cup December 2026 info was updated on the official One Piece store site. Results will be added once published; Limitless's One Piece list has lagged for weeks, so One Piece results may stay unconfirmed.",
-  "source": "OnePiece.gg",
-  "url": "https://onepiece.gg/store-treasure-cup-december-2026-has-been-updated/"
+  "title": "Today: Pokémon Regional Las Vegas; One Piece Regionals 5–6 Dec",
+  "detail": "Pokémon Regional Las Vegas is today. One Piece Regionals (Munich, Utrecht, Peoria, Santiago, Mexico City) run 5–6 Dec, with Store Treasure Cups 4–20 Dec tied to the OP-18 release. No results yet; Limitless's One Piece list has lagged for months, so One Piece results may stay unconfirmed.",
+  "source": "Limitless upcoming events",
+  "url": "https://limitlesstcg.com/tournaments/upcoming"
+ },
+ {
+  "id": "h2",
+  "date": "Sat 5 Dec 2026",
+  "kind": "mover",
+  "game": "Pokémon",
+  "importance": "",
+  "title": "30th Celebration chase cards: slow slide, no 20% moves",
+  "detail": "Cardmarket via TCGdex, avg7 vs avg30: Mew ex 152 SIR €71.39 vs €76.99 (−7%), Mewtwo ex €35.06 vs €40.55 (−14%), Pikachu ex €42.75 vs €45.87 (−7%), Gengar ex €52.53 vs €59.31 (−11%). Nothing near the 20% alert level; no deal signal either.",
+  "source": "TCGdex (Cardmarket)",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-152"
  },
  {
   "id": "h3",
-  "date": "Fri 4 Dec 2026",
+  "date": "Sat 5 Dec 2026",
   "kind": "news",
   "game": "One Piece",
   "importance": "",
-  "title": "No new official One Piece announcement; Japan starter decks 19 Dec (unconfirmed)",
-  "detail": "The official site's newest notice is still the 17 Nov banned/restricted addition. A third-party Japanese release calendar lists two One Piece starter decks for 19 Dec in Japan; not confirmed on the official site. Price moves were not re-checked today.",
-  "source": "Samurai Sword Tokyo release calendar",
-  "url": "https://samuraiswordtokyo.com/id/blogs/news/japanese-tcg-release-calendar-december-2026"
+  "title": "No new official One Piece or Pokémon announcement found",
+  "detail": "Searches show nothing new since yesterday. Last official One Piece notice is still the 17 Nov banned/restricted addition; Starter Decks ST-37/ST-38 are listed for 18–19 Dec. Réunion shop stock was not re-checked today.",
+  "source": "Bandai One Piece news",
+  "url": "https://en.onepiece-cardgame.com/news/?category=news"
  }
 ]
