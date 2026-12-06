@@ -1,34 +1,45 @@
 [
  {
   "id": "h1",
-  "date": "Sat 5 Dec 2026",
+  "date": "Sun 6 Dec 2026",
   "kind": "event",
   "game": "Both",
   "importance": "",
-  "title": "Today: Pokémon Regional Las Vegas; One Piece Regionals 5–6 Dec",
-  "detail": "Pokémon Regional Las Vegas is today. One Piece Regionals (Munich, Utrecht, Peoria, Santiago, Mexico City) run 5–6 Dec, with Store Treasure Cups 4–20 Dec tied to the OP-18 release. No results yet; Limitless's One Piece list has lagged for months, so One Piece results may stay unconfirmed.",
-  "source": "Limitless upcoming events",
-  "url": "https://limitlesstcg.com/tournaments/upcoming"
+  "title": "Las Vegas Regional and One Piece Regionals: no results posted yet",
+  "detail": "Pokémon Regional Las Vegas and the One Piece Regionals (Munich, Utrecht, Peoria, Santiago, Mexico City) ran 5–6 Dec. Limitless's Pokémon list still ends at Stuttgart (28 Nov), so no Las Vegas winner yet. One Piece results stay unconfirmed (Limitless's list has lagged for months). Next: One Piece Regional Paris and Treasure Cup Rungis on 12 Dec.",
+  "source": "Limitless tournaments",
+  "url": "https://limitlesstcg.com/tournaments"
  },
  {
   "id": "h2",
-  "date": "Sat 5 Dec 2026",
+  "date": "Sun 6 Dec 2026",
+  "kind": "news",
+  "game": "Pokémon",
+  "importance": "",
+  "title": "US products out 4 Dec: Unova Heavy Hitters box, 30th Celebration binder and tins",
+  "detail": "Per ICv2 (article of 17 Sep), the Unova Heavy Hitters Premium Collection ($59.99) has Zekrom ex, Reshiram ex, Victini and Zoroark promos, an oversize Kyurem ex, and six Black Bolt plus six White Flare packs. A separate roundup lists the 30th Celebration Binder ($31.99) and ex Tins ($21.99) for the same day. US dates and prices only; French dates not checked, and the roundup is a single source.",
+  "source": "ICv2",
+  "url": "https://icv2.com/articles/news/view/63405/pokemon-tcg-unova-heavy-hitters-premium-collection-incoming"
+ },
+ {
+  "id": "h3",
+  "date": "Sun 6 Dec 2026",
   "kind": "mover",
   "game": "Pokémon",
   "importance": "",
-  "title": "30th Celebration chase cards: slow slide, no 20% moves",
-  "detail": "Cardmarket via TCGdex, avg7 vs avg30: Mew ex 152 SIR €71.39 vs €76.99 (−7%), Mewtwo ex €35.06 vs €40.55 (−14%), Pikachu ex €42.75 vs €45.87 (−7%), Gengar ex €52.53 vs €59.31 (−11%). Nothing near the 20% alert level; no deal signal either.",
+  "title": "30th Celebration chase cards: still drifting down, no 20% moves",
+  "detail": "Cardmarket via TCGdex, avg7 vs avg30: Mew ex 152 SIR €72.23 vs €75.22 (−4%), Mewtwo ex €36.37 vs €39.18 (−7%), Pikachu ex €43.60 vs €44.81 (−3%), Gengar ex €58.99 vs €59.02 (flat). Nothing near the 20% alert level and no deal signal.",
   "source": "TCGdex (Cardmarket)",
   "url": "https://api.tcgdex.net/v2/en/cards/30th-152"
  },
  {
-  "id": "h3",
-  "date": "Sat 5 Dec 2026",
+  "id": "h4",
+  "date": "Sun 6 Dec 2026",
   "kind": "news",
   "game": "One Piece",
   "importance": "",
-  "title": "No new official One Piece or Pokémon announcement found",
-  "detail": "Searches show nothing new since yesterday. Last official One Piece notice is still the 17 Nov banned/restricted addition; Starter Decks ST-37/ST-38 are listed for 18–19 Dec. Réunion shop stock was not re-checked today.",
+  "title": "No new One Piece announcement; ST-37/ST-38 still 18–19 Dec",
+  "detail": "Nothing new on Bandai's news page beyond the 27 Nov banned/restricted list and the updated December Treasure Cup listings. Réunion shop sites were not readable today (Sortilège returned an error), so stock is unchecked.",
   "source": "Bandai One Piece news",
   "url": "https://en.onepiece-cardgame.com/news/?category=news"
  }
