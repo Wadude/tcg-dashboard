@@ -1,16 +1,5 @@
 [
  {
-  "id": "pk-puebla",
-  "game": "Pokémon",
-  "name": "Regional Puebla",
-  "date": "2026-10-24",
-  "when": "24 Oct 2026",
-  "location": "Mexico",
-  "status": "Done",
-  "result": "Andrew Hedrick (2026 World Champion), Dragapult ex (2,234 players)",
-  "url": "https://limitlesstcg.com/tournaments/583"
- },
- {
   "id": "pk-gdansk",
   "game": "Pokémon",
   "name": "Regional Gdańsk",
@@ -70,10 +59,10 @@
   "game": "One Piece",
   "name": "Regional Oklahoma City",
   "date": "2026-11-21",
-  "when": "Sat 21 Nov 2026",
+  "when": "21–22 Nov 2026",
   "location": "USA",
-  "result": "Played Sat 21 Nov. Still no results on Limitless (its One Piece list ends 26 Jul). Unconfirmed.",
-  "url": "https://onepiece.limitlesstcg.com/tournaments/upcoming",
+  "result": "Benny won, beating Darklasso in the final (969 players, 21–22 Nov). Red/Green Luffy took all 8 top-8 places. From a blog report (Thornberry Media), not Limitless: treat as reported.",
+  "url": "https://www.thornberrymedia.com/post/red-green-luffy-deck-lists-oklahoma-city-2026",
   "status": "Done"
  },
  {
@@ -95,7 +84,7 @@
   "when": "Sat 28 Nov 2026",
   "location": "Germany",
   "status": "Done",
-  "result": "Leander Andreichuk won (2,698 players); 2nd Ye Wang Chen, 3rd Julian Patz. Deck not checked.",
+  "result": "Leander Andreichuk won (2,698 players); 2nd Ye Wang Chen, 3rd Julian Patz (Limitless). Winning deck not shown on the page I could read.",
   "url": "https://limitlesstcg.com/tournaments/586"
  },
  {
@@ -106,7 +95,7 @@
   "when": "Sat 28 Nov 2026",
   "location": "Spain",
   "status": "Done",
-  "result": "Played 28 Nov. No result found: Limitless One Piece list still ends 26 Jul. Unconfirmed.",
+  "result": "Played 28 Nov. No result found (searched 7 Dec). Unconfirmed.",
   "url": "https://onepiece.limitlesstcg.com/tournaments/upcoming"
  },
  {
@@ -116,9 +105,9 @@
   "date": "2026-12-05",
   "when": "Sat 5 Dec 2026",
   "location": "USA",
-  "status": "Upcoming",
-  "result": "",
-  "url": "https://limitlesstcg.com/tournaments/upcoming"
+  "status": "Done",
+  "result": "Played 5 Dec. No result on Limitless yet (its list still ends at Stuttgart). Unconfirmed.",
+  "url": "https://limitlesstcg.com/tournaments"
  },
  {
   "id": "op-munich",
@@ -127,8 +116,8 @@
   "date": "2026-12-05",
   "when": "5–6 Dec 2026",
   "location": "Germany · Netherlands",
-  "status": "Upcoming",
-  "result": "Treasure Cups in both cities on 6 Dec",
+  "status": "Done",
+  "result": "Played 5–6 Dec. No results found. Unconfirmed.",
   "url": "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html"
  },
  {
@@ -138,8 +127,8 @@
   "date": "2026-12-05",
   "when": "5–6 Dec 2026",
   "location": "USA · Chile · Mexico",
-  "status": "Upcoming",
-  "result": "",
+  "status": "Done",
+  "result": "Played 5–6 Dec. No results found. Unconfirmed.",
   "url": "https://onepiece.limitlesstcg.com/tournaments/upcoming"
  },
  {

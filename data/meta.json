@@ -3,112 +3,98 @@
   "id": "pk-dragapult",
   "game": "Pokémon",
   "deck": "Dragapult ex",
-  "share": 0.3565,
+  "share": 0.3452,
   "key_cards": "Dragapult ex, Drakloak, Dreepy"
  },
  {
   "id": "pk-basicbox",
   "game": "Pokémon",
   "deck": "Basic Box (Ogerpon / Clefairy)",
-  "share": 0.1164,
+  "share": 0.1089,
   "key_cards": "Teal Mask Ogerpon ex, Lillie's Clefairy ex"
  },
  {
   "id": "pk-slowking",
   "game": "Pokémon",
   "deck": "Slowking Seek Inspiration",
-  "share": 0.0835,
+  "share": 0.0866,
   "key_cards": "Slowking. Won Gdańsk on 31 Oct."
  },
  {
   "id": "pk-zoroark",
   "game": "Pokémon",
   "deck": "N's Zoroark ex",
-  "share": 0.0889,
+  "share": 0.0671,
   "key_cards": "N's Zoroark ex"
- },
- {
-  "id": "pk-alakazam",
-  "game": "Pokémon",
-  "deck": "Alakazam Powerful Hand",
-  "share": 0.0309,
-  "key_cards": "Alakazam"
- },
- {
-  "id": "pk-festival",
-  "game": "Pokémon",
-  "deck": "Festival Lead",
-  "share": 0.0342,
-  "key_cards": "Dipplin, Thwackey"
- },
- {
-  "id": "pk-hydrapple",
-  "game": "Pokémon",
-  "deck": "Hydrapple ex",
-  "share": 0.0406,
-  "key_cards": "Hydrapple ex"
- },
- {
-  "id": "pk-dhelmise",
-  "game": "Pokémon",
-  "deck": "Dhelmise Hide n' Sneak",
-  "share": 0.0205,
-  "key_cards": "Dhelmise, Banette"
  },
  {
   "id": "pk-excadrill",
   "game": "Pokémon",
   "deck": "Mega Excadrill ex",
-  "share": 0.0453,
+  "share": 0.0649,
   "key_cards": "Mega Excadrill ex"
  },
  {
   "id": "pk-crustle",
   "game": "Pokémon",
   "deck": "Crustle Mysterious Rock Inn",
-  "share": 0.0587,
+  "share": 0.0537,
   "key_cards": "Crustle"
  },
  {
-  "id": "op-nami",
-  "game": "One Piece",
-  "deck": "Blue/Yellow Nami",
-  "share": 0.235,
-  "key_cards": "Same as last week: Limitless shows no One Piece results after July. Unconfirmed."
+  "id": "pk-hydrapple",
+  "game": "Pokémon",
+  "deck": "Hydrapple ex",
+  "share": 0.0537,
+  "key_cards": "Hydrapple ex"
  },
  {
-  "id": "op-luffy",
-  "game": "One Piece",
-  "deck": "Green/Blue Luffy",
-  "share": 0.229,
-  "key_cards": "Same as last week: Limitless shows no One Piece results after July. Unconfirmed."
+  "id": "pk-festival",
+  "game": "Pokémon",
+  "deck": "Festival Lead",
+  "share": 0.0411,
+  "key_cards": "Dipplin, Thwackey"
  },
  {
-  "id": "op-enel",
-  "game": "One Piece",
-  "deck": "Purple Enel",
-  "share": 0.227,
-  "key_cards": "Same as last week: Limitless shows no One Piece results after July. Unconfirmed."
- },
- {
-  "id": "op-rosinante",
-  "game": "One Piece",
-  "deck": "Purple/Yellow Rosinante",
-  "share": 0.099,
-  "key_cards": "Same as last week: Limitless shows no One Piece results after July. Unconfirmed."
- },
- {
-  "id": "op-blackbeard",
-  "game": "One Piece",
-  "deck": "Black/Yellow Blackbeard",
-  "share": 0.089,
-  "key_cards": "Same as last week: Limitless shows no One Piece results after July. Unconfirmed."
+  "id": "pk-alakazam",
+  "game": "Pokémon",
+  "deck": "Alakazam Powerful Hand",
+  "share": 0.0308,
+  "key_cards": "Alakazam"
  },
  {
   "id": "pk-rayquaza",
   "game": "Pokémon",
   "deck": "Mega Rayquaza ex",
-  "share": 0.0258,
+  "share": 0.0223,
   "key_cards": "Mega Rayquaza ex (ME06)"
+ },
+ {
+  "id": "pk-dhelmise",
+  "game": "Pokémon",
+  "deck": "Dhelmise Hide n' Sneak",
+  "share": 0.016,
+  "key_cards": "Dhelmise, Banette"
+ },
+ {
+  "id": "pk-lucario",
+  "game": "Pokémon",
+  "deck": "Mega Lucario ex",
+  "share": 0.0158,
+  "key_cards": "Mega Lucario ex"
+ },
+ {
+  "id": "op-xebec",
+  "game": "One Piece",
+  "deck": "Blue Rocks D. Xebec",
+  "share": 0.307,
+  "key_cards": "Most-played leader at Oklahoma City (21–22 Nov, 969 players). Single event, reported by Thornberry Media. Limitless still has no One Piece data after July."
+ },
+ {
+  "id": "op-luffy",
+  "game": "One Piece",
+  "deck": "Red/Green Luffy (OP13-001)",
+  "share": 0.269,
+  "key_cards": "26.9% of the Oklahoma City field but all 8 of the top 8. Jewelry Bonney (EB05-001) can't be played with this leader from 27 Nov. Single event, reported."
  }
 ]

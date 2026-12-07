@@ -1,102 +1,112 @@
 [
  {
   "id": "w1",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 1,
   "game": "Both",
   "heading": "The week in short",
-  "body": "The 30th Celebration slide sped up: Mew ex 152 is €68.73 (−12% against its 30-day average, was €76.60 a week ago) and Mega Darkrai ex 116, last week's only riser, fell to €162.79 (−11%). In One Piece the older Japanese boxes keep dropping now OP-18 is out: OP-17 $82 (−30% over four weeks), OP-05 $162 (−23%), OP-09 $105 (−17%). The first OP-18 Japanese box price is $85. Aura Seeker (Mega Lucario Z ex) came out in Japan on 27 November. Your collection is worth about €53.51 on paper (€51.60 last week), but two Japanese cards read €0.02, which looks like a price-source gap, not a real crash. We still cannot confirm results for Stuttgart (28 to 29 November) or any One Piece regional since July.\n\nWhat to do: keep holding 30th Celebration singles but buy only on dips, one card at a time. Do not buy OP-17, OP-09 or OP-05 boxes yet. 27 days left on Réunion: buy the French sealed you want.",
-  "source": "https://api.tcgdex.net/v2/en/sets/30th",
+  "body": "The 30th Celebration slide has slowed: Mew ex 152 is €68.79 (7-day average −3% against 30-day), Mewtwo ex 151 €34.54 (−5%), Pikachu ex 150 €38.87 (−4%). Last week the same cards were −12% to −16%. Mega Darkrai ex 116 is flat at €162.63. In One Piece, Japanese box prices keep sliding: OP-05 $150 (−29% over four weeks), PRB-01 $105 (−30%), OP-17 $82 (−25%), and OP-13 $100 (−21%, was $126). Newly confirmed: Benny won the Oklahoma City Regional (969 players) and Red/Green Luffy took the whole top 8. Your collection is worth about €55.34 on paper (€53.51 last week). We still have no confirmed winner for the 5 December Pokémon Las Vegas Regional or any One Piece event after Oklahoma City.\n\nWhat to do: hold 30th Celebration singles and buy only on dips. Don't buy older Japanese One Piece boxes yet. 20 days left on Réunion: buy the French sealed you want.",
+  "source": "api.tcgdex.net",
   "url": "https://api.tcgdex.net/v2/en/sets/30th"
  },
  {
   "id": "w2",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 2,
   "game": "One Piece",
-  "heading": "Japanese boxes: OP-17 is the one sliding",
-  "body": "Japanese booster-box prices (eBay sold medians, opboxindex, page dated 30 November): OP-17 $82 (−29.9% over four weeks; last week −14.5% at $100), OP-05 $162 (−22.9%; it was $194 last week and $213 at the spike), OP-09 $105 (−17.3%), PRB-01 $110 (−26.7%, median dated 20 Nov), OP-18 $85 (first price, no trend yet). EB-02 $159 (+17.8%) and OP-10 $100 (+14.9%) are old medians (10 and 13 November), so ignore them. Steady ones: OP-11 $120, OP-12 $120 (+4%), OP-13 $126, OP-15 and OP-16 $95.\n\nWhy: OP-18 gives sellers a new box to chase, and the previous one always gets dumped. The OP-05 jump and drop in three weeks shows thin sales, not demand.\n\nWhat to do: don't buy any of these yet. OP-17 can still fall; watch for it to stop moving for two weeks. Japanese OP-18 at $85 is the cheapest recent launch on this list, but it has no price history, so wait for singles to settle.",
+  "heading": "Japanese boxes: more fallers, OP-13 joins",
+  "body": "Japanese booster-box prices (eBay sold medians, opboxindex, data dated 7 December): PRB-01 $105 (−30.0%; $110 last week), OP-05 $150 (−28.6%; $162 last week), OP-17 $82 (−24.8%; unchanged week on week), OP-13 $100 (−20.6%; $126 last week), OP-09 $91 (−16.5%; $105 last week), EB-05 $100 (−8.3%), OP-14 $82 (−7.9%). OP-18 sits at $82 (was $85, no 4-week change yet). Steady: OP-11 $120, OP-12 $120, OP-15 $97, OP-16 $95, OP-07 $80. EB-02 at $157 (+57%) and OP-10 at $100 (+15%) rest on old sales (24 and 13 November): ignore them. OP-01 $242 (−17%) is a 17 November median.\n\nWhy: OP-18 gave sellers a new box to chase and older boxes get dumped. Four weeks of falls across so many sets points to broad supply, not one bad set.\n\nWhat to do: still wait. OP-17 has been flat at $82 for a week, so it may be finding a floor; look for two flat weeks before buying. OP-13 is the new one to watch.",
   "source": "opboxindex.com",
   "url": "https://opboxindex.com/"
  },
  {
   "id": "w3",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 3,
-  "game": "Pokémon",
-  "heading": "30th Celebration: down faster; Darkrai turns over",
-  "body": "Cardmarket via TCGdex, read 29 November (7-day average against 30-day): Mew ex 152 €68.73 (−12%, was €76.60), Mewtwo ex 151 €35.84 (−15%, was €41.40), Pikachu ex 150 €39.72 (−16%, was €47.14), Gengar ex 154 €54.58 (−12%, was €60.72), Jirachi ex 155 €25.96 (−12%), Sylveon ex 153 €26.58 (−8%), Greninja ex 148 €13.06 (−13%), Salamence ex 156 €12.58 (−14%). Last week's drops were 3 to 9%, so the slide has roughly doubled in speed.\n\nPitch Black: Mega Darkrai ex 116 is €162.79 (7-day €152.56 vs 30-day €172.05, −11%), down from €183.58 and +6% last week. Morpeko ex 117 is the opposite: €55.84, 7-day €52.03 vs 30-day €48.54 (+7%).\n\nWhat to do: hold what you own; it is a collector set and the drop is a post-launch settling, not a collapse. If you want Mew ex 152, don't rush: two weeks of falling trend. Don't buy Darkrai at the old price.",
-  "source": "Cardmarket via TCGdex",
-  "url": "https://api.tcgdex.net/v2/en/sets/30th"
+  "game": "One Piece",
+  "heading": "Oklahoma City: Red/Green Luffy sweeps, then a Bonney restriction",
+  "body": "Reported by Thornberry Media: Benny won the Oklahoma City Regional (21–22 November, 969 players), beating Darklasso in an all-Luffy final. Red/Green Luffy (OP13-001) took all eight top-8 places even though Blue Rocks D. Xebec was the most-played leader (30.7% of the field against Luffy's 26.9%). All eight lists ran four Jewelry Bonney (EB05-001). From 27 November, Bonney cannot be played with Monkey.D.Luffy as leader (per the same report; Bandai's notice is on its news page, dated 17 November). This is one blog's account, not Limitless data, so treat the numbers as reported.\n\nWhat to do: as a collector, the Luffy lists lose a key card, which may cool demand for Luffy-deck staples, but we have no price data on that yet. Don't sell on this alone.",
+  "source": "www.thornberrymedia.com",
+  "url": "https://www.thornberrymedia.com/post/red-green-luffy-deck-lists-oklahoma-city-2026"
  },
  {
   "id": "w4",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 4,
   "game": "Pokémon",
-  "heading": "Aura Seeker is out in Japan",
-  "body": "Aura Seeker (ME7) is dated Friday 27 November in Japan: 78 cards, 5 cards per ¥200 pack, headlined by Mega Lucario Z ex, Mega Absol Z ex and Mega Garchomp Z ex (Wargamer; I did not find an official Japanese page, so the date is reported, not confirmed). The English version, Flowing Fists, is 5 February 2027 per Wargamer and 6 February per ICV2: sources conflict. No French date found.\n\nWhat to do: Japanese singles for Mega Lucario Z ex will be at their most expensive in the first two weeks. Wait before buying, and remember Mauritius shipping starts after 27 December.",
-  "source": "Wargamer; ICV2",
-  "url": "https://www.wargamer.com/pokemon-trading-card-game/aura-seeker-release-date-japan"
+  "heading": "30th Celebration: the fall slows; Pitch Black quiet",
+  "body": "Cardmarket via TCGdex, read 7 December (7-day average against 30-day): Mew ex 152 €68.79 trend (€72.81 vs €75.06, −3%), Mewtwo ex 151 €34.54 (−5%), Pikachu ex 150 €38.87 (−4%), Gengar ex 154 €57.64 trend (+2%), Jirachi ex 155 €25.81 (−3%), Sylveon ex 153 €26.58 (−3%), Greninja ex 148 €12.60 (−5%), Salamence ex 156 €11.69 (−8%). Last week's drops were 8% to 16%, so the slide has roughly halved. Mew ex trend is flat on last week (€68.73).\n\nPitch Black: Mega Darkrai ex 116 €162.63 (7-day €170.83 vs 30-day €170.70, flat; last week −11%). Morpeko ex 117 €46.31 (−9%) after last week's rise to €55.84.\n\nWhat to do: hold what you own. Prices look to be settling, not collapsing. If you want Mew ex 152 it is no longer in free fall, but there's no rush before January.",
+  "source": "api.tcgdex.net",
+  "url": "https://api.tcgdex.net/v2/en/sets/30th"
  },
  {
   "id": "w5",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 5,
+  "game": "Pokémon",
+  "heading": "Aura Seeker out in Japan; Flowing Fists in February",
+  "body": "Aura Seeker (ME7) came out in Japan on 27 November: ¥200 a pack of 5, headlined by Mega Lucario Z ex (057/078) (Nerdsnack; Wargamer). The English and French version, Flowing Fists, is 6 February 2027 per LorenZone, ICV2 and Pokedexia, and 5 February per Wargamer and Bill's Archive (marked reported). I did not find a French-specific date or an official Pokémon page. Also reported: Pokémon Day 2027 Collection, US $14.99, out 29 January (ICv2); no French price or date found. Mega Lucario ex already makes up 1.58% of tournament decks (Limitless).\n\nWhat to do: Japanese Mega Lucario Z ex singles are likely at their dearest in the first weeks; wait. Remember Mauritius shipping starts after 27 December.",
+  "source": "lorenzone.fr",
+  "url": "https://lorenzone.fr/blogs/news/pokemon-mega-evolution-poings-fluides-date-sortie-6-fevrier-2027"
+ },
+ {
+  "id": "w6",
+  "edition": "Week of 7 December 2026",
+  "order": 6,
   "game": "Both",
-  "heading": "Championships: Stuttgart and Alicante still missing",
-  "body": "Pokémon: Limitless's list ends at Champions League Chiba, 22 November (Hiromu Sasaki, 8,000 players), Latin America Internationals São Paulo (Vinícius Fernandez, 2,646 players) and Buenos Aires (Calvin Connor, 553). Regional Stuttgart was 28 to 29 November (Serebii, Victory Road); no result is posted yet, so it is unconfirmed. Winning decks for LAIC, Buenos Aires and Chiba still not checked.\n\nMeta (Limitless, TEF-DLR format, unchanged from last week): Dragapult ex 35.65%, Basic Box 11.64%, N's Zoroark ex 8.89%, Slowking 8.35%, Crustle 5.87%, Mega Excadrill ex 4.53%, Hydrapple ex 4.06%, Festival Lead 3.42%, Alakazam 3.09%, Mega Rayquaza ex 2.58%.\n\nOne Piece: Limitless still ends on 26 July, so Alicante (28 Nov), Oklahoma City (21 Nov), Porto, Sydney and Bristol are all unconfirmed. The One Piece meta table is the old OP16 format, not current.",
+  "heading": "Championships",
+  "body": "Pokémon: Limitless's list still ends at Regional Stuttgart (28 November): Leander Andreichuk won, 2,698 players (2nd Ye Wang Chen, 3rd Julian Patz). I could not read the winning deck. Regional Las Vegas was played 5 December; no result is posted, so it is unconfirmed. Next on the list: Sydney and Atlanta, 16 January.\n\nMeta (Limitless decks page, 7 December): Dragapult ex 34.52%, Basic Box 10.89%, Slowking 8.66%, N's Zoroark ex 6.71%, Mega Excadrill ex 6.49%, Crustle 5.37%, Hydrapple ex 5.37%, Festival Lead 4.11%, Alakazam 3.08%, Mega Rayquaza ex 2.23%. The window may have moved since last week (Dragapult 35.65%), so read small changes loosely.\n\nOne Piece: Limitless's One Piece list still ends in July. Oklahoma City is covered above (reported, not Limitless). No result found for Alicante (28 Nov), Porto, Sydney, Bristol, or the 5–6 December events in Munich, Utrecht, Peoria, Santiago and Mexico City. Unconfirmed.",
   "source": "limitlesstcg.com",
   "url": "https://limitlesstcg.com/tournaments"
  },
  {
-  "id": "w6",
-  "edition": "Week of 30 November 2026",
-  "order": 6,
-  "game": "Both",
-  "heading": "Your collection",
-  "body": "Rebuilt on 30 November: 95 of 122 cards priced, listed value €53.51 (about Rs 2,747) against €51.60 in last week's edition. Rate Rs 51.34 per euro (open.er-api.com, 30 Nov; valutafx was not reachable, last week Rs 51.30).\n\nTwo Japanese 151 cards now read €0.02: Pikachu 025/165 (was €1.26) and Dragonite 149/165 (was €0.88). That is almost certainly a missing or broken price, not a real fall (the same cards swung last week), so I have not treated it as a loss. Other moves: Charizard ex 006/165 JP €1.12 (was €2.11), Dragonair 148/165 JP €1.76 (was €2.06).\n\nTop cards: Albia 109/084 €5.97, Flagadoss 090/084 €5.15, Arcanine 059/165 €4.41, Hitmonlee 107/165 €4.06 (Rising), Clefable 036/165 €2.89 (Rising).\n\nWhat to do: nothing to sell; the whole collection is less than one Règne Delta booster bundle. Keep the Rising cards (Hitmonlee, Clefable, Oddish).",
-  "source": "TCGdex / Yuyu-tei via build_collection.py",
-  "url": "https://api.tcgdex.net/v2/en/sets/sv02a"
- },
- {
   "id": "w7",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 7,
   "game": "Both",
-  "heading": "Language gaps",
-  "body": "No like-for-like English, French and Japanese prices this week: Cardmarket pools languages and TCGdex has no clean French Règne Delta data. The one visible gap is Japanese OP-18 at $85 a box (opboxindex) against French OP-17 at €9.49 a booster at Planet Geek (so about €228 for 24, last week's check, not repeated): French sealed costs far more than Japanese, but you are buying French cards you can read and trade locally. Not re-checked this week: Mega Rayquaza and Xebec Manga prices.",
-  "source": "opboxindex.com; planetgeek.re",
-  "url": "https://opboxindex.com/"
+  "heading": "Your collection",
+  "body": "Rebuilt on 7 December: 95 of 122 cards priced, listed value €55.34 (about Rs 2,792) against €53.51 last week. Rate Rs 50.46 per euro (open.er-api.com, 7 Dec; valutafx could not be read; last week Rs 51.34).\n\nMost of the list is bulk: 45 cards read €0.05 or less. Top cards: Flagadoss 090/084 €6.01, Albia 109/084 €5.88, Arcanine 059/165 €4.41, Hitmonlee 107/165 €4.06 (Rising), Clefable 036/165 €2.89 (Rising). Japanese Pikachu 025/165 recovered to €0.58 (was €0.02), which confirms last week's reading was a price-source gap. Dragonite 149/165 still reads €0.02, which looks like a gap too. Nothing in the collection moved 20% or more on Cardmarket.\n\nWhat to do: hold all. The cards marked Rising (Hitmonlee, Clefable, Oddish, Méga-Sharpedo ex) are small money; there is nothing worth selling at these prices.",
+  "source": "api.tcgdex.net",
+  "url": "https://api.tcgdex.net/v2/en/sets/30th"
  },
  {
   "id": "w8",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 8,
   "game": "Both",
-  "heading": "Your Réunion window: 27 days left",
-  "body": "You have 27 days on the island until 27 December. Miyata Kard Market (Saint-Louis): Tuesday to Thursday 13:00 to 18:00, Friday and Saturday 13:00 to 23:00 (game nights), closed Monday; it has a Règne Delta guide and an OP-18 guide dated 20 November, but its home page shows no OP-18 stock or price. Last week's stock (checked 23 Nov, not repeated): ME06 bundle €44.99, display €239.99, ETB sold out. Planet Geek: ME06 booster €7.99, French OP17 booster €9.49 (checked 23 Nov). Call PUNK Records, Le Tampon (0693 00 31 81) about OP-18; Sortilèges' site shows no prices, so call first.\n\nWhat to do: this week, decide your sealed French buys and ask Miyata about OP-18 and the Pokémon Valentine's box. After 27 December you buy from Mauritius.",
-  "source": "miyatakardmarket.re",
-  "url": "https://miyatakardmarket.re/"
+  "heading": "Language gaps",
+  "body": "Only the One Piece Japanese box prices were checked this week; I did not run a like-for-like EN/FR/JP comparison, so there is no new gap figure to report. For reference, Japanese OP-17 sits at $82 and OP-18 at $82 on opboxindex, while the French OP-17 display was €229.90 at launch (see Calendar). Pokémon singles: the 30th Celebration prices above are Cardmarket (mostly European) trends in EUR.\n\nWhat to do: for One Piece sealed, Japanese is the cheaper route right now and still falling; French sealed is what you can buy on Réunion before 27 December.",
+  "source": "opboxindex.com",
+  "url": "https://opboxindex.com/"
  },
  {
   "id": "w9",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 9,
   "game": "Both",
-  "heading": "Coming up",
-  "body": "5 Dec: Pokémon Regional Las Vegas; One Piece Munich, Utrecht, Peoria, Santiago, Mexico City. 12 to 13 Dec: One Piece Paris and Treasure Cup Rungis (watch French prices). 18 to 19 Dec: One Piece ST-37 and ST-38 starter decks. 2027: Pokémon Valentine's box 27 Jan (reported by a retailer), One Piece EB-06 29 Jan, Flowing Fists 5 or 6 Feb, Pokémon Europe Internationals London 19 to 21 Feb, OP-19 5 Mar (JP 27 Feb), PEB-01 23 Apr. See the Calendar for sources and the dates that are only reported.",
-  "source": "Bandai; Limitless",
-  "url": "https://onepiece.limitlesstcg.com/tournaments/upcoming"
+  "heading": "Réunion window",
+  "body": "20 days left on Réunion (until 27 December), then you are buying from Mauritius. This week I did not find new stock or price information on the Réunion shop sites: stock is unconfirmed, so call or check before you go (Sortilèges shows prices but not stock). Store events: Treasure Cup runs 4–20 December in France; the Paris Regional and Rungis Treasure Cup are 12–13 December. ST-37 and ST-38 starter decks come out 18–19 December in English and Japanese.\n\nWhat to do: decide this week which French sealed you want (OP-18 French box, 30th Anniversary ETB, Delta Reign boxes) and buy while shipping is cheap; Japanese boxes can wait because they are falling.",
+  "source": "en.onepiece-cardgame.com",
+  "url": "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html"
  },
  {
   "id": "w10",
-  "edition": "Week of 30 November 2026",
+  "edition": "Week of 7 December 2026",
   "order": 10,
   "game": "Both",
+  "heading": "Coming up",
+  "body": "12–13 Dec: One Piece Regional Paris and Treasure Cup Rungis. 18–19 Dec: ST-37 and ST-38 starter decks. 19 Dec: One Piece regionals Monroeville and Melbourne. 9–10 Jan 2027: One Piece Season 2 Finals, North America (Orlando). 16 Jan: Pokémon Regionals Sydney and Atlanta. 16–17 Jan: One Piece Season 2 Finals, Europe (venue unconfirmed). 27 Jan: Valentine's Day box (reported only). 29 Jan: Pokémon Day 2027 Collection (US) and One Piece EB-06 East Blue. 5–6 Feb: Flowing Fists (EN). 19–21 Feb: European Internationals, London. 5 Mar: OP-19 (EN).",
+  "source": "limitlesstcg.com",
+  "url": "https://limitlesstcg.com/tournaments/upcoming"
+ },
+ {
+  "id": "w11",
+  "edition": "Week of 7 December 2026",
+  "order": 11,
+  "game": "Both",
   "heading": "About the numbers",
-  "body": "Euro prices: Cardmarket via TCGdex, read 29 November; movers compare the 7-day with the 30-day average. I checked only the 30th Celebration and Pitch Black cards. One Piece box prices are eBay sold medians in dollars (opboxindex, 30 Nov), no MUR because no dollar rate was sourced. Rate Rs 51.34 per euro. Unconfirmed: Stuttgart result, all One Piece results since July, winning decks of LAIC, Chiba and Buenos Aires, French dates for OP-18 and Aura Seeker, English Flowing Fists date, the €0.02 JP 151 prices, and the old medians for EB-02 and OP-10. Collection: 95 of 122 priced. Shop stock from 23 November was not re-checked. Limitless One Piece data is stale since July.",
-  "source": "",
-  "url": ""
+  "body": "Pokémon prices are Cardmarket values read through TCGdex (trend, 7-day and 30-day averages). One Piece boxes are eBay sold medians from opboxindex in USD; each row has its own sale date and some are weeks old and thin. Collection prices come from TCGdex, Yuyu-tei and Limitless via the build script. Rate Rs 50.46 per euro (open.er-api.com, 7 Dec). Tournament data is from Limitless; its One Piece list stops in July, so One Piece results here come from other reports and are marked reported. Anything marked unconfirmed has no source I could read. This is information, not financial advice.",
+  "source": "opboxindex.com",
+  "url": "https://opboxindex.com/"
  }
 ]

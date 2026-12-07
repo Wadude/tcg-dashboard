@@ -106,7 +106,7 @@
   "date": "2026-11-21",
   "when": "21–28 Nov 2026",
   "details": "French retailers (Lorenzone) say 20 Nov, with a 24-booster display; Bandai has not given a French date, so unconfirmed. Play-in lists pre-release events from 21 Nov at €35 for 6 boosters.",
-  "status": "Upcoming",
+  "status": "Released",
   "url": "https://lorenzone.fr/blogs/news/one-piece-op18-la-domination-de-dieu-date-sortie-cartes"
  },
  {
@@ -176,13 +176,24 @@
   "url": "https://en.onepiece-cardgame.com/products/"
  },
  {
+  "id": "pk-pokeday27",
+  "game": "Pokémon",
+  "region": "EN (US)",
+  "name": "Pokémon Day 2027 Collection",
+  "date": "2027-01-29",
+  "when": "29 Jan 2027 (US)",
+  "details": "US $14.99: stamped foil Pikachu promo, plastic coin, three booster packs, TCG Live code. French price and date not found.",
+  "status": "Upcoming",
+  "url": "https://icv2.com/articles/news/view/63870/pokemon-day-2027-collection-hits-preorder"
+ },
+ {
   "id": "pk-me7-en",
   "game": "Pokémon",
   "region": "EN",
   "name": "Flowing Fists (ME7)",
   "date": "2027-02-06",
   "when": "5–6 Feb 2027 (sources conflict)",
-  "details": "English version of Aura Seeker, headlined by Mega Lucario Z ex. Wargamer says 5 Feb 2027, ICV2 says 6 Feb 2027 (sources conflict; check an official Pokémon page).",
+  "details": "English version of Aura Seeker, headlined by Mega Lucario Z ex. Wargamer says 5 Feb 2027, ICV2 says 6 Feb 2027 (sources conflict; check an official Pokémon page). (Rechecked 7 Dec: LorenZone and ICV2 say 6 Feb; Wargamer and Bill's Archive say 5 Feb. Still no French-specific date.)",
   "status": "Upcoming",
   "url": "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists"
  },
