@@ -1,46 +1,46 @@
 [
  {
   "id": "h1",
-  "date": "Mon 7 Dec 2026",
   "kind": "event",
-  "game": "Both",
-  "importance": "",
-  "title": "Las Vegas Regional still not on Limitless; next Pokémon events are in January",
-  "detail": "Limitless's Pokémon results list still ends at Stuttgart (28 Nov, won by Leander Andreichuk), so there is no confirmed Las Vegas winner yet. Its upcoming list starts 16 Jan 2027 (Sydney and Atlanta Regionals). One Piece results remain unconfirmed; next dates stay Regional Paris and Treasure Cup Rungis on 12 Dec (from yesterday's note).",
-  "source": "Limitless tournaments",
-  "url": "https://limitlesstcg.com/tournaments"
+  "game": "Pokémon",
+  "importance": "High",
+  "title": "Las Vegas Regional result is up: Evan Kirkpatrick (Basic Box) leads the standings",
+  "detail": "Limitless now lists Regional Las Vegas. Top 8 by its standings: 1 Evan Kirkpatrick (Basic Box), 2 Kurt Raymond (N's Zoroark), 3 Noah Sakadjian (N's Zoroark), 4 James Kowalski (Basic Box), 5 Shashi Naraine (Mega Excadrill), 6 Richard Anderson (Slowking), 7 Shoichi Saito (Dragapult), 8 Maxwell Wyatt (Mega Rayquaza). Limitless dates the page 3 Dec, so check the final top-cut bracket before treating rank 1 as the confirmed champion.",
+  "source": "Limitless tournament page",
+  "url": "https://limitlesstcg.com/tournaments/587",
+  "date": "Tue 8 Dec 2026"
  },
  {
   "id": "h2",
-  "date": "Mon 7 Dec 2026",
-  "kind": "news",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Pokémon Day 2027 Collection is up for pre-order (US: $14.99, out 29 Jan 2027)",
-  "detail": "Per ICv2 (article of 12 Nov): a stamped foil Pikachu promo, a plastic coin, three booster packs and a Pokémon TCG Live code. US price and date only; French price and date not found.",
-  "source": "ICv2",
-  "url": "https://icv2.com/articles/news/view/63870/pokemon-day-2027-collection-hits-preorder"
- },
- {
-  "id": "h3",
-  "date": "Mon 7 Dec 2026",
   "kind": "mover",
   "game": "Pokémon",
   "importance": "",
-  "title": "30th Celebration chase cards: small dip again, no 20% moves",
-  "detail": "Cardmarket via TCGdex, avg7 vs avg30: Mew ex 152 SIR €72.81 vs €75.06 (−3%), Pikachu ex €42.64 vs €44.58 (−4%), Mewtwo ex €37.26 vs €39.16 (−5%). Nothing near the 20% alert level and no deal signal.",
+  "title": "30th Celebration chase cards: still slightly down, no 20% moves",
+  "detail": "Cardmarket via TCGdex, avg7 vs avg30: Mew ex 152 SIR €73.26 vs €75.11 (−2%), Pikachu ex €42.02 vs €44.38 (−5%), Mewtwo ex €37.60 vs €39.08 (−4%). Current trend prices are about 7–10% below avg7, so a small dip, not a deal signal.",
   "source": "TCGdex (Cardmarket)",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-152"
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-152",
+  "date": "Tue 8 Dec 2026"
+ },
+ {
+  "id": "h3",
+  "kind": "event",
+  "game": "One Piece",
+  "importance": "",
+  "title": "Next One Piece dates unchanged: Paris and Rungis 12–13 Dec; results of 5–6 Dec still unconfirmed",
+  "detail": "Onepiece.gg lists the December Treasure Cup update; Limitless' One Piece list shows no December Regional results yet. Winners of Munich, Utrecht and Peoria are not confirmed.",
+  "source": "Limitless One Piece",
+  "url": "https://onepiece.limitlesstcg.com/tournaments",
+  "date": "Tue 8 Dec 2026"
  },
  {
   "id": "h4",
-  "date": "Mon 7 Dec 2026",
   "kind": "news",
   "game": "One Piece",
   "importance": "",
-  "title": "No new One Piece announcement; ST-37/ST-38 still 18–19 Dec",
-  "detail": "Bandai's news page has nothing newer than the 17 Nov banned/restricted notice. Store Treasure Cup runs 4–20 Dec. Réunion shop sites were not checked today, so stock is unconfirmed.",
+  "title": "No new Bandai announcement; ST-37/ST-38 still 18–19 Dec",
+  "detail": "Bandai's English news page has nothing newer than the 17 Nov banned/restricted notice. Réunion shop stock was not confirmed today (Miyata Kard Market homepage shows a Pokémon 30e Anniversaire Coffret Dresseur d'Élite listing, but no stock or price read).",
   "source": "Bandai One Piece news",
-  "url": "https://en.onepiece-cardgame.com/news/?category=news"
+  "url": "https://en.onepiece-cardgame.com/news/?category=news",
+  "date": "Tue 8 Dec 2026"
  }
 ]
