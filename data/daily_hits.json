@@ -2,34 +2,12 @@
  {
   "id": "h1",
   "kind": "news",
-  "game": "Pokémon",
+  "game": "Both",
   "importance": "",
-  "title": "Mega Greninja ex League Battle Deck due 11 Dec",
-  "detail": "A December release roundup lists the Mega Greninja ex League Battle Deck for 11 Dec (earlier date was 13 Nov). It is a retail deck for players, not a chase product. Date comes from a blog roundup that cites Pokémon's own December list; not checked on pokemon.com, so treat as reported. The same roundup lists the 30th Celebration Binder Collection and ex Tins as out on 4 Dec in the US.",
-  "source": "Every Pokémon TCG product releasing in December 2026 (blog roundup)",
-  "url": "https://www.josephwriteranderson.com/blog/every-pokmon-tcg-product-releasing-in-december-2026",
-  "date": "Thu 10 Dec 2026"
- },
- {
-  "id": "h2",
-  "kind": "news",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Pocket: Legend of the Silver Ocean (Lugia) lands 15 Dec",
-  "detail": "Digital only, not the physical game. The last Pocket booster of 2026 arrives 15 Dec, 5pm PST (16 Dec UTC) per PocketGamer. Only useful if you also play Pocket.",
-  "source": "PocketGamer",
-  "url": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-announced/",
-  "date": "Thu 10 Dec 2026"
- },
- {
-  "id": "h3",
-  "kind": "mover",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Price check: no 20% moves on the 30th Celebration chase cards",
-  "detail": "Cardmarket via TCGdex, avg7 vs avg30: Mew ex 152 SIR €74.27 vs €74.78 (−1%, trend €70.50); Mewtwo ex 151 €37.77 vs €38.63 (−2%, trend €35.01); Pikachu ex 150 €42.84 vs €44.40 (−4%, trend €41.13); Morpeko ex 117 €44.07 vs €46.35 (−5%, trend €46.42). Slides have slowed. One Piece results from Munich, Utrecht, Peoria, Santiago and Mexico City (5–6 Dec) are still not published on Limitless; unconfirmed. Next dates unchanged: Paris and Rungis 12–13 Dec; ST-37/ST-38 18–19 Dec.",
-  "source": "TCGdex (Cardmarket)",
+  "title": "Quiet day",
+  "detail": "Nothing new since yesterday. Mew ex 152 SIR avg7 €76.13 vs avg30 €74.23 (+3%), Mewtwo ex 151 −2%, Pikachu ex 150 −4%: no 20% moves. Limitless still shows no new One Piece results after 26 Jul (Munich, Utrecht, Peoria, Santiago, Mexico City still unconfirmed) and no new Pokémon results after Las Vegas. Miyata Kardmarket lists no new Pokémon or One Piece pre-orders; its 30th Anniversary Elite Trainer Box shows sold out, no restock date. Reminder: Mega Greninja ex League Battle Deck is reported for today (11 Dec, unverified), and Paris / Rungis One Piece events are tomorrow and Sunday (12–13 Dec).",
+  "source": "TCGdex (Cardmarket); Limitless; Miyata Kardmarket",
   "url": "https://api.tcgdex.net/v2/en/cards/30th-152",
-  "date": "Thu 10 Dec 2026"
+  "date": "Fri 11 Dec 2026"
  }
 ]
