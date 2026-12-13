@@ -1,13 +1,35 @@
 [
  {
   "id": "h1",
-  "kind": "news",
-  "game": "Both",
+  "kind": "event",
+  "game": "One Piece",
   "importance": "",
-  "title": "Quiet day",
-  "detail": "Nothing new since yesterday. Mew ex 152 SIR avg7 €76.13 vs avg30 €74.23 (+3%), Mewtwo ex 151 −0%, Pikachu ex 150 −0%: no 20% moves. Limitless still lists no One Piece results after 26 Jul and no Pokémon results after Las Vegas. The official One Piece news page has nothing dated 9–12 Dec. Miyata Kardmarket shows no new pre-orders; its 30th Anniversary Elite Trainer Box is still sold out. Today: the One Piece Paris Regional and Rungis Treasure Cup (12–13 Dec). Unconfirmed: the Mega Greninja ex League Battle Deck is reported for 11 Dec by a roundup site, not checked on pokemon.com.",
-  "source": "TCGdex (Cardmarket); Limitless; en.onepiece-cardgame.com; Miyata Kardmarket",
+  "title": "Paris Regional and Rungis Treasure Cup: second day today",
+  "detail": "The French events to watch for French card prices run 12–13 Dec. No results are published yet (Limitless's One Piece list had nothing for December when checked), so the winner is unconfirmed.",
+  "source": "Limitless One Piece; events list",
+  "url": "https://onepiece.limitlesstcg.com/tournaments",
+  "date": "Sun 13 Dec 2026"
+ },
+ {
+  "id": "h2",
+  "kind": "news",
+  "game": "Pokémon",
+  "importance": "",
+  "title": "Pokémon TCG Pocket: Legend of the Silver Ocean due 15 Dec (US) / 16 Dec (UTC)",
+  "detail": "Phone-game expansion with Lugia ex and Piplup ex, not physical cards. Date comes from a news site, not checked on an official page, so treat it as reported.",
+  "source": "PocketGamer.com",
+  "url": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-announced/",
+  "date": "Sun 13 Dec 2026"
+ },
+ {
+  "id": "h3",
+  "kind": "mover",
+  "game": "Pokémon",
+  "importance": "",
+  "title": "No 20% price moves on your chase cards",
+  "detail": "7-day vs 30-day average (Cardmarket via TCGdex): Mew ex 152 SIR €76.38 vs €74.10 (+3%), Mewtwo ex 151 +2%, Pikachu ex 150 +1%, Greninja ex 148 +1%, Salamence ex 156 −4%, Morpeko ex 117 −5%. The slide on the 30th Celebration cards has stopped. Not checked today: One Piece cards and Japanese prices.",
+  "source": "TCGdex (Cardmarket)",
   "url": "https://api.tcgdex.net/v2/en/cards/30th-152",
-  "date": "Sat 12 Dec 2026"
+  "date": "Sun 13 Dec 2026"
  }
 ]
