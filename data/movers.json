@@ -1,152 +1,172 @@
 [
  {
-  "id": "m-morpeko",
-  "game": "Pokémon",
-  "item": "Morpeko ex 117 (Pitch Black)",
-  "language": "All",
-  "change": "−9%",
-  "price": "€46.31 (≈ Rs 2,337)",
-  "why": "7-day €42.93 vs 30-day €46.94 (trend €46.31, Cardmarket via TCGdex, read 7 Dec). Gave back last week's rise: trend was €55.84.",
-  "url": "https://api.tcgdex.net/v2/en/cards/me05-117"
- },
- {
-  "id": "m-salamence",
-  "game": "Pokémon",
-  "item": "Salamence ex 156 (30th Celebration)",
-  "language": "All",
-  "change": "−8%",
-  "price": "€11.69 (≈ Rs 590)",
-  "why": "7-day €12.54 vs 30-day €13.61 (trend €11.69, Cardmarket via TCGdex, read 7 Dec).",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-156"
- },
- {
-  "id": "m-mewtwo",
-  "game": "Pokémon",
-  "item": "Mewtwo ex 151 SIR (30th Celebration)",
-  "language": "All",
-  "change": "−5%",
-  "price": "€34.54 (≈ Rs 1,743)",
-  "why": "7-day €37.26 vs 30-day €39.16 (trend €34.54, Cardmarket via TCGdex, read 7 Dec). The slide is slowing: −15% last week.",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-151"
- },
- {
-  "id": "m-greninja",
-  "game": "Pokémon",
-  "item": "Greninja ex 148 (30th Celebration)",
-  "language": "All",
-  "change": "−5%",
-  "price": "€12.60 (≈ Rs 636)",
-  "why": "7-day €13.46 vs 30-day €14.22 (trend €12.60, Cardmarket via TCGdex, read 7 Dec).",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-148"
- },
- {
-  "id": "m-pikachu",
-  "game": "Pokémon",
-  "item": "Pikachu ex 150 (30th Celebration)",
-  "language": "All",
-  "change": "−4%",
-  "price": "€38.87 (≈ Rs 1,961)",
-  "why": "7-day €42.64 vs 30-day €44.58 (trend €38.87, Cardmarket via TCGdex, read 7 Dec). −16% last week.",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-150"
- },
- {
-  "id": "m-mew152",
+  "id": "m-30th-152",
   "game": "Pokémon",
   "item": "Mew ex 152 SIR (30th Celebration)",
   "language": "All",
-  "change": "−3%",
-  "price": "€68.79 (≈ Rs 3,471)",
-  "why": "7-day €72.81 vs 30-day €75.06 (trend €68.79, Cardmarket via TCGdex, read 7 Dec). Flat on last week's €68.73 trend.",
+  "change": "+3%",
+  "price": "€72.84 (≈ Rs 3,688)",
+  "why": "7-day €76.38 vs 30-day €74.10 (trend €72.84, Cardmarket via TCGdex, read 14 Dec).",
   "url": "https://api.tcgdex.net/v2/en/cards/30th-152"
  },
  {
-  "id": "m-prb01",
+  "id": "m-30th-151",
+  "game": "Pokémon",
+  "item": "Mewtwo ex 151 SIR (30th Celebration)",
+  "language": "All",
+  "change": "+2%",
+  "price": "€36.71 (≈ Rs 1,859)",
+  "why": "7-day €38.97 vs 30-day €38.09 (trend €36.71, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-151"
+ },
+ {
+  "id": "m-30th-150",
+  "game": "Pokémon",
+  "item": "Pikachu ex 150 (30th Celebration)",
+  "language": "All",
+  "change": "+1%",
+  "price": "€42.44 (≈ Rs 2,149)",
+  "why": "7-day €44.18 vs 30-day €43.64 (trend €42.44, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-150"
+ },
+ {
+  "id": "m-30th-153",
+  "game": "Pokémon",
+  "item": "Sylveon ex 153 (30th Celebration)",
+  "language": "All",
+  "change": "+6%",
+  "price": "€29.72 (≈ Rs 1,505)",
+  "why": "7-day €30.68 vs 30-day €28.86 (trend €29.72, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-153"
+ },
+ {
+  "id": "m-30th-156",
+  "game": "Pokémon",
+  "item": "Salamence ex 156 (30th Celebration)",
+  "language": "All",
+  "change": "−4%",
+  "price": "€11.71 (≈ Rs 593)",
+  "why": "7-day €12.44 vs 30-day €13.01 (trend €11.71, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/30th-156"
+ },
+ {
+  "id": "m-me05-116",
+  "game": "Pokémon",
+  "item": "Mega Darkrai ex 116 (Pitch Black)",
+  "language": "All",
+  "change": "−5%",
+  "price": "€157.35 (≈ Rs 7,967)",
+  "why": "7-day €160.44 vs 30-day €168.35 (trend €157.35, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/me05-116"
+ },
+ {
+  "id": "m-me05-117",
+  "game": "Pokémon",
+  "item": "Morpeko ex 117 (Pitch Black)",
+  "language": "All",
+  "change": "−5%",
+  "price": "€44.20 (≈ Rs 2,238)",
+  "why": "7-day €42.89 vs 30-day €45.24 (trend €44.20, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/me05-117"
+ },
+ {
+  "id": "m-me06-141",
+  "game": "Pokémon",
+  "item": "Mega Rayquaza ex 141 gold (Delta Reign)",
+  "language": "All",
+  "change": "−4%",
+  "price": "€171.25 (≈ Rs 8,670)",
+  "why": "7-day €168.54 vs 30-day €176.43 (trend €171.25, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/me06-141"
+ },
+ {
+  "id": "m-me06-138",
+  "game": "Pokémon",
+  "item": "Mega Rayquaza ex 138 SIR (Delta Reign)",
+  "language": "All",
+  "change": "−5%",
+  "price": "€234.94 (≈ Rs 11,895)",
+  "why": "7-day €244.53 vs 30-day €256.81 (trend €234.94, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/me06-138"
+ },
+ {
+  "id": "m-me06-084",
+  "game": "Pokémon",
+  "item": "Mega Rayquaza ex 084 (Delta Reign)",
+  "language": "All",
+  "change": "−14%",
+  "price": "€2.38 (≈ Rs 120)",
+  "why": "7-day €2.54 vs 30-day €2.95 (trend €2.38, Cardmarket via TCGdex, read 14 Dec).",
+  "url": "https://api.tcgdex.net/v2/en/cards/me06-084"
+ },
+ {
+  "id": "m-prb-01",
   "game": "One Piece",
   "item": "PRB-01 booster box (Japanese)",
   "language": "JP",
   "change": "−30%",
   "price": "$105",
-  "why": "Median dated 1 Dec. Down from $110 last week. (opboxindex, 7 Dec; eBay sold medians.)",
+  "why": "eBay sold median, 4-week change, per opboxindex (data dated 14 Dec; median-sale date 12-01).",
   "url": "https://opboxindex.com/"
  },
  {
-  "id": "m-op05",
+  "id": "m-op-05",
   "game": "One Piece",
   "item": "OP-05 booster box (Japanese)",
   "language": "JP",
   "change": "−29%",
   "price": "$150",
-  "why": "Median dated 1 Dec. $162 last week, $213 at the spike. (opboxindex, 7 Dec; eBay sold medians.)",
+  "why": "eBay sold median, 4-week change, per opboxindex (data dated 14 Dec; median-sale date 12-01).",
   "url": "https://opboxindex.com/"
  },
  {
-  "id": "m-op17",
+  "id": "m-op-17",
   "game": "One Piece",
   "item": "OP-17 booster box (Japanese)",
   "language": "JP",
-  "change": "−25%",
-  "price": "$82",
-  "why": "Median dated 5 Dec. Flat on last week's $82 but 4-week trend still −25%. (opboxindex, 7 Dec; eBay sold medians.)",
+  "change": "−28%",
+  "price": "$79",
+  "why": "eBay sold median, 4-week change, per opboxindex (data dated 14 Dec; median-sale date 13 Dec).",
   "url": "https://opboxindex.com/"
  },
  {
-  "id": "m-op13",
+  "id": "m-op-13",
   "game": "One Piece",
   "item": "OP-13 booster box (Japanese)",
   "language": "JP",
   "change": "−21%",
   "price": "$100",
-  "why": "Median dated 4 Dec. Was $126 last week: new faller. (opboxindex, 7 Dec; eBay sold medians.)",
+  "why": "eBay sold median, 4-week change, per opboxindex (data dated 14 Dec; median-sale date 13 Dec).",
   "url": "https://opboxindex.com/"
  },
  {
-  "id": "m-op09",
+  "id": "m-eb-05",
+  "game": "One Piece",
+  "item": "EB-05 booster box (Japanese)",
+  "language": "JP",
+  "change": "−18%",
+  "price": "$89",
+  "why": "eBay sold median, 4-week change, per opboxindex (data dated 14 Dec; median-sale date 13 Dec).",
+  "url": "https://opboxindex.com/"
+ },
+ {
+  "id": "m-op-09",
   "game": "One Piece",
   "item": "OP-09 booster box (Japanese)",
   "language": "JP",
   "change": "−17%",
-  "price": "$91",
-  "why": "Median dated 6 Dec. $105 last week. (opboxindex, 7 Dec; eBay sold medians.)",
+  "price": "$90",
+  "why": "eBay sold median, 4-week change, per opboxindex (data dated 14 Dec; median-sale date 13 Dec).",
   "url": "https://opboxindex.com/"
  },
  {
-  "id": "m-op01",
+  "id": "m-op-10",
   "game": "One Piece",
-  "item": "OP-01 booster box (Japanese)",
+  "item": "OP-10 booster box (Japanese)",
   "language": "JP",
-  "change": "−17%",
-  "price": "$242",
-  "why": "Median dated 17 Nov (three weeks old, thin). Treat with caution. (opboxindex, 7 Dec; eBay sold medians.)",
-  "url": "https://opboxindex.com/"
- },
- {
-  "id": "m-eb05",
-  "game": "One Piece",
-  "item": "EB-05 booster box (Japanese)",
-  "language": "JP",
-  "change": "−8%",
+  "change": "+12%",
   "price": "$100",
-  "why": "Median dated 6 Dec. (opboxindex, 7 Dec; eBay sold medians.)",
-  "url": "https://opboxindex.com/"
- },
- {
-  "id": "m-eb02",
-  "game": "One Piece",
-  "item": "EB-02 booster box (Japanese)",
-  "language": "JP",
-  "change": "+57%",
-  "price": "$157",
-  "why": "Median dated 24 Nov: thin sales, ignore the headline. (opboxindex, 7 Dec; eBay sold medians.)",
-  "url": "https://opboxindex.com/"
- },
- {
-  "id": "m-op18",
-  "game": "One Piece",
-  "item": "OP-18 booster box (Japanese)",
-  "language": "JP",
-  "change": "n/a",
-  "price": "$82",
-  "why": "First price was $85 last week; no 4-week change yet. (opboxindex, 7 Dec; eBay sold medians.)",
+  "why": "eBay sold median, 4-week change, per opboxindex (data dated 14 Dec; median-sale date 28 Nov (old sale)).",
   "url": "https://opboxindex.com/"
  }
 ]

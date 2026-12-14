@@ -138,7 +138,7 @@
   "name": "ST-37 The Desert Princess and the Pirates",
   "date": "2026-12-18",
   "when": "18–19 Dec 2026",
-  "details": "Starter deck.",
+  "details": "Starter deck. US price not shown on Bandai's page. Miyata Kard Market lists FR and EN pre-orders at €24.90, arrival expected 23 Dec (shown as sold out).",
   "status": "Upcoming",
   "url": "https://en.onepiece-cardgame.com/products/"
  },
@@ -147,9 +147,9 @@
   "game": "One Piece",
   "region": "EN · JP",
   "name": "ST-38 Baroque Works",
-  "date": "2026-12-19",
-  "when": "Sat 19 Dec 2026",
-  "details": "Starter deck.",
+  "date": "2026-12-18",
+  "when": "Fri 18 Dec 2026",
+  "details": "Starter deck, $16.99 (EN, Bandai). Miyata Kard Market lists FR and EN pre-orders at €24.90 with arrival expected 23 Dec (shown as sold out).",
   "status": "Upcoming",
   "url": "https://en.onepiece-cardgame.com/products/"
  },
@@ -192,10 +192,10 @@
   "region": "EN",
   "name": "Flowing Fists (ME7)",
   "date": "2027-02-06",
-  "when": "5–6 Feb 2027 (sources conflict)",
-  "details": "English version of Aura Seeker, headlined by Mega Lucario Z ex. Wargamer says 5 Feb 2027, ICV2 says 6 Feb 2027 (sources conflict; check an official Pokémon page). (Rechecked 7 Dec: LorenZone and ICV2 say 6 Feb; Wargamer and Bill's Archive say 5 Feb. Still no French-specific date.)",
+  "when": "Sat 6 Feb 2027",
+  "details": "English version of Aura Seeker, headlined by Mega Lucario Z ex. 6 Feb per GamingHQ, ICV2 and LorenZone; Pokémon says later English sets also come out on Saturdays. TCG Live gets it 4 Feb; prereleases from 23 Jan. Earlier sources said 5 Feb. No French-specific date found.",
   "status": "Upcoming",
-  "url": "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists"
+  "url": "https://gaminghq.eu/2026/11/23/pokemon-tcg-flowing-fists-saturday-release-2027/"
  },
  {
   "id": "pk-m7a-jp",
@@ -229,5 +229,16 @@
   "details": "The Drawing of Your Dreams. $7.99 a pack.",
   "status": "Upcoming",
   "url": "https://en.onepiece-cardgame.com/products/"
+ },
+ {
+  "id": "pk-ex-star-jp",
+  "game": "Pokémon",
+  "region": "JP",
+  "name": "ex★ sets: Magma Heartbeat, Lightning Impact, Aurora Ripples",
+  "date": "2027-05-21",
+  "when": "21 May 2027 (JP)",
+  "details": "Three Japanese sets; international date not known. Reported by Nerdsnack's 2027 calendar; not checked on an official page.",
+  "status": "Upcoming",
+  "url": "https://nerdsnack.com/tcg-release-calendar-2027/"
  }
 ]
