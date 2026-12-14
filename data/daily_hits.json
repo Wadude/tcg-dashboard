@@ -1,35 +1,13 @@
 [
  {
   "id": "h1",
-  "kind": "event",
-  "game": "One Piece",
-  "importance": "",
-  "title": "Paris Regional and Rungis Treasure Cup: second day today",
-  "detail": "The French events to watch for French card prices run 12–13 Dec. No results are published yet (Limitless's One Piece list had nothing for December when checked), so the winner is unconfirmed.",
-  "source": "Limitless One Piece; events list",
-  "url": "https://onepiece.limitlesstcg.com/tournaments",
-  "date": "Sun 13 Dec 2026"
- },
- {
-  "id": "h2",
   "kind": "news",
-  "game": "Pokémon",
+  "game": "Both",
   "importance": "",
-  "title": "Pokémon TCG Pocket: Legend of the Silver Ocean due 15 Dec (US) / 16 Dec (UTC)",
-  "detail": "Phone-game expansion with Lugia ex and Piplup ex, not physical cards. Date comes from a news site, not checked on an official page, so treat it as reported.",
-  "source": "PocketGamer.com",
-  "url": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-announced/",
-  "date": "Sun 13 Dec 2026"
- },
- {
-  "id": "h3",
-  "kind": "mover",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "No 20% price moves on your chase cards",
-  "detail": "7-day vs 30-day average (Cardmarket via TCGdex): Mew ex 152 SIR €76.38 vs €74.10 (+3%), Mewtwo ex 151 +2%, Pikachu ex 150 +1%, Greninja ex 148 +1%, Salamence ex 156 −4%, Morpeko ex 117 −5%. The slide on the 30th Celebration cards has stopped. Not checked today: One Piece cards and Japanese prices.",
-  "source": "TCGdex (Cardmarket)",
-  "url": "https://api.tcgdex.net/v2/en/cards/30th-152",
-  "date": "Sun 13 Dec 2026"
+  "title": "Quiet day",
+  "detail": "Nothing new since yesterday. Paris Regional and Rungis Treasure Cup (12–13 Dec) are over but no results are published yet, so winners are unconfirmed. Chase cards still steady (Mew ex 152 SIR €72.84 now; 7-day vs 30-day average +3%). Next: Pokémon TCG Pocket expansion 15–16 Dec (reported), One Piece ST-37 and ST-38 on 18–19 Dec.",
+  "source": "TCGdex (Cardmarket); Limitless One Piece",
+  "url": "https://onepiece.limitlesstcg.com/tournaments",
+  "date": "Mon 14 Dec 2026"
  }
 ]
