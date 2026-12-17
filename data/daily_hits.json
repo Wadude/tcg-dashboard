@@ -4,32 +4,21 @@
   "kind": "news",
   "game": "One Piece",
   "importance": "Medium",
-  "title": "Réunion: ST-37 and ST-38 starter decks on pre-order at Miyata Kard Market",
-  "detail": "Both listed at €24.90 each (≈ Rs 1,260), French and English versions, expected arrival 23 Dec. The page also shows \"Épuisé\" (sold out) next to the cart button, so check before going. Same shop's Win a Box OP18 event (Sun 20 Dec, 14:00, €15) is sold out. Pokémon 30e Anniversaire Elite Trainer Box and EV03 are also marked sold out there. Release is 18 Dec (EN), so a 23 Dec arrival leaves only a few days before you leave Réunion on 27 Dec.",
-  "source": "Miyata Kard Market (read 16 Dec)",
-  "url": "https://www.miyatakardmarket.re",
-  "date": "Wed 16 Dec 2026"
+  "title": "Tomorrow: ST-37 and ST-38 starter decks release (EN, 18 Dec)",
+  "detail": "English ST-37 (red/blue, Luffy) and ST-38 (blue/black, Mr.0 Crocodile) come out 18 Dec at about $16.99 each (US retail price); Japanese editions 19 Dec. Each has 51 cards, 10 DON!! and a bonus pack. Dates come from a retailer/fan site, not Bandai, so check before going. In Réunion, Miyata Kard Market still lists both at €24.90 (≈ Rs 1,260) with arrival expected 23 Dec and a sold-out label next to the cart button (unchanged since yesterday).",
+  "source": "onepiece.gg (fan site); Miyata Kard Market",
+  "url": "https://onepiece.gg/st-37-st-38-release-event-has-been-announced/",
+  "date": "Thu 17 Dec 2026"
  },
  {
   "id": "h2",
-  "kind": "news",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Pokémon TCG Pocket: Legend of the Silver Ocean out today; Live trade-in opens",
-  "detail": "Pocket expansion Legend of the Silver Ocean launched 16 Dec (01:00 UTC). On TCG Live, Trade Credits can be exchanged for Overnumbered cards from the 30th Celebration set from 15 Dec. Digital only, no effect on physical card prices. Secondary source (Pikawiz and a search summary), not checked on pokemon.com.",
-  "source": "Pikawiz (secondary)",
-  "url": "https://www.pikawiz.com/guides/pokemon-tcg-live-winter-update-2026",
-  "date": "Wed 16 Dec 2026"
- },
- {
-  "id": "h3",
   "kind": "collection",
   "game": "Pokémon",
   "importance": "",
-  "title": "Chase cards: no big moves (nothing over the 20% line)",
-  "detail": "7-day vs 30-day Cardmarket averages: Mew ex 152 SIR €76.10 vs €73.85 (+3%); Sylveon ex 153 +6%; Mega Darkrai ex 116 −5%; Mega Rayquaza ex 138 SIR €241.93 vs €255.03 (−5%); gold 141 €163.31 vs €175.90 (−7%). Mega Rayquaza is drifting down slowly. No buy signal yet. Still no published results for Paris Regional and Rungis Treasure Cup (12–13 Dec), so winners are unconfirmed. Next: ST-37/ST-38 on 18 Dec, Regionals Monroeville and Melbourne 19 Dec.",
-  "source": "TCGdex (Cardmarket, read 16 Dec); Limitless",
-  "url": "https://api.tcgdex.net/v2/en/cards/me06-138",
-  "date": "Wed 16 Dec 2026"
+  "title": "Chase cards: still no big moves",
+  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 138 SIR €242.53 vs €255.50 (−5%); gold 141 €157.04 vs €176.12 (−11%, drifting down, under the 20% line); 084 about €2.57 vs €2.84 (−10%). No buy signal. Still no published results for Paris Regional and Rungis (12–13 Dec): winners unconfirmed. Next: Regionals Monroeville and Melbourne on 19 Dec.",
+  "source": "TCGdex (Cardmarket, read 17 Dec)",
+  "url": "https://api.tcgdex.net/v2/en/cards/me06-141",
+  "date": "Thu 17 Dec 2026"
  }
 ]
