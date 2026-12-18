@@ -4,21 +4,32 @@
   "kind": "news",
   "game": "One Piece",
   "importance": "Medium",
-  "title": "Tomorrow: ST-37 and ST-38 starter decks release (EN, 18 Dec)",
-  "detail": "English ST-37 (red/blue, Luffy) and ST-38 (blue/black, Mr.0 Crocodile) come out 18 Dec at about $16.99 each (US retail price); Japanese editions 19 Dec. Each has 51 cards, 10 DON!! and a bonus pack. Dates come from a retailer/fan site, not Bandai, so check before going. In Réunion, Miyata Kard Market still lists both at €24.90 (≈ Rs 1,260) with arrival expected 23 Dec and a sold-out label next to the cart button (unchanged since yesterday).",
-  "source": "onepiece.gg (fan site); Miyata Kard Market",
-  "url": "https://onepiece.gg/st-37-st-38-release-event-has-been-announced/",
-  "date": "Thu 17 Dec 2026"
+  "title": "Today: ST-37 and ST-38 starter decks release (EN, 18 Dec)",
+  "detail": "English ST-37 (red/blue, Luffy) and ST-38 (blue/black, Mr.0 Crocodile) are listed for 18 Dec at about $16.99 each; Japanese editions 19 Dec. Each has 51 cards, 10 DON!! and a bonus pack. The date and price come from fan/retailer sites, not Bandai, so confirm before going. Japanese price is reported as ¥1,320 or ¥1,430 depending on the source (unresolved). In Réunion, Miyata Kard Market's front page shows no One Piece products today; ST-37/ST-38 were last seen there at €24.90 (≈ Rs 1,260) with arrival expected 23 Dec (seen 17 Dec, unconfirmed today).",
+  "source": "Polkastarter (summary of Bandai pages); onepiece.gg; Miyata Kard Market",
+  "url": "https://polkastarter.com/blog/one-piece-st37-st38-starter-decks",
+  "date": "Fri 18 Dec 2026"
  },
  {
   "id": "h2",
   "kind": "collection",
   "game": "Pokémon",
   "importance": "",
-  "title": "Chase cards: still no big moves",
-  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 138 SIR €242.53 vs €255.50 (−5%); gold 141 €157.04 vs €176.12 (−11%, drifting down, under the 20% line); 084 about €2.57 vs €2.84 (−10%). No buy signal. Still no published results for Paris Regional and Rungis (12–13 Dec): winners unconfirmed. Next: Regionals Monroeville and Melbourne on 19 Dec.",
-  "source": "TCGdex (Cardmarket, read 17 Dec)",
+  "title": "Chase cards: Mega Rayquaza gold keeps sliding, still under the 20% line",
+  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 141 gold €154.53 vs €175.13 (−12%, was −11% yesterday); 138 SIR €235.79 vs €252.10 (−6%); 084 €2.54 vs €2.81 (−10%). No buy signal yet.",
+  "source": "TCGdex (Cardmarket, read 18 Dec)",
   "url": "https://api.tcgdex.net/v2/en/cards/me06-141",
-  "date": "Thu 17 Dec 2026"
+  "date": "Fri 18 Dec 2026"
+ },
+ {
+  "id": "h3",
+  "kind": "event",
+  "game": "One Piece",
+  "importance": "",
+  "title": "Tomorrow: Regionals Monroeville and Melbourne (19 Dec)",
+  "detail": "Next One Piece Regionals are tomorrow. Results for Paris and Rungis (12–13 Dec) are still not found on the sources checked, so winners stay unconfirmed. No Pokémon event result to report today.",
+  "source": "Limitless One Piece (tournament list)",
+  "url": "https://onepiece.limitlesstcg.com/tournaments",
+  "date": "Fri 18 Dec 2026"
  }
 ]
