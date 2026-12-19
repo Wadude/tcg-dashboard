@@ -1,35 +1,35 @@
 [
  {
   "id": "h1",
-  "kind": "news",
+  "kind": "event",
   "game": "One Piece",
-  "importance": "Medium",
-  "title": "Today: ST-37 and ST-38 starter decks release (EN, 18 Dec)",
-  "detail": "English ST-37 (red/blue, Luffy) and ST-38 (blue/black, Mr.0 Crocodile) are listed for 18 Dec at about $16.99 each; Japanese editions 19 Dec. Each has 51 cards, 10 DON!! and a bonus pack. The date and price come from fan/retailer sites, not Bandai, so confirm before going. Japanese price is reported as ¥1,320 or ¥1,430 depending on the source (unresolved). In Réunion, Miyata Kard Market's front page shows no One Piece products today; ST-37/ST-38 were last seen there at €24.90 (≈ Rs 1,260) with arrival expected 23 Dec (seen 17 Dec, unconfirmed today).",
-  "source": "Polkastarter (summary of Bandai pages); onepiece.gg; Miyata Kard Market",
-  "url": "https://polkastarter.com/blog/one-piece-st37-st38-starter-decks",
-  "date": "Fri 18 Dec 2026"
+  "importance": "",
+  "title": "Today: One Piece Regionals Monroeville and Melbourne",
+  "detail": "Both Regionals are today (19 Dec). Results are not out yet. Paris and Rungis (12–13 Dec) are still missing from the Limitless list I could read (its newest entry was July), so those winners stay unconfirmed. No Pokémon event result to report.",
+  "source": "Limitless One Piece (tournament list)",
+  "url": "https://onepiece.limitlesstcg.com/tournaments",
+  "date": "Sat 19 Dec 2026"
  },
  {
   "id": "h2",
   "kind": "collection",
   "game": "Pokémon",
   "importance": "",
-  "title": "Chase cards: Mega Rayquaza gold keeps sliding, still under the 20% line",
-  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 141 gold €154.53 vs €175.13 (−12%, was −11% yesterday); 138 SIR €235.79 vs €252.10 (−6%); 084 €2.54 vs €2.81 (−10%). No buy signal yet.",
-  "source": "TCGdex (Cardmarket, read 18 Dec)",
+  "title": "Chase cards: Mega Rayquaza gold still sliding, under the 20% line",
+  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 141 gold €153.10 vs €174.53 (−12%, was −12% yesterday); 138 SIR €237.49 vs €251.18 (−5%); 084 €2.52 vs €2.76 (−9%). No move of 20% or more, so no buy signal yet.",
+  "source": "TCGdex (Cardmarket, read 19 Dec)",
   "url": "https://api.tcgdex.net/v2/en/cards/me06-141",
-  "date": "Fri 18 Dec 2026"
+  "date": "Sat 19 Dec 2026"
  },
  {
   "id": "h3",
-  "kind": "event",
+  "kind": "news",
   "game": "One Piece",
   "importance": "",
-  "title": "Tomorrow: Regionals Monroeville and Melbourne (19 Dec)",
-  "detail": "Next One Piece Regionals are tomorrow. Results for Paris and Rungis (12–13 Dec) are still not found on the sources checked, so winners stay unconfirmed. No Pokémon event result to report today.",
-  "source": "Limitless One Piece (tournament list)",
-  "url": "https://onepiece.limitlesstcg.com/tournaments",
-  "date": "Fri 18 Dec 2026"
+  "title": "ST-37 / ST-38 starter decks: Japan release today, Réunion arrival still unconfirmed",
+  "detail": "Japanese editions are listed for 19 Dec (EN came out 18 Dec). Miyata Kard Market's front page shows no One Piece products today; earlier it listed ST-37/ST-38 at €24.90 (≈ Rs 1,260) with arrival expected 23 Dec (unconfirmed). Sortilège's front page names no new products.",
+  "source": "Miyata Kard Market; Sortilège; Polkastarter (summary of Bandai pages)",
+  "url": "https://miyatakardmarket.re",
+  "date": "Sat 19 Dec 2026"
  }
 ]
