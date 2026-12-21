@@ -1,46 +1,35 @@
 [
  {
   "id": "h1",
-  "kind": "event",
-  "game": "One Piece",
-  "importance": "",
-  "title": "Regionals Monroeville and Melbourne played yesterday, winners unconfirmed",
-  "detail": "Both Regionals were on 19 Dec. Limitless' tournament list I can read still stops in July, so no winners or decks yet (Paris and Rungis from 12–13 Dec also still unconfirmed). Calendar marked Done. Next big dates: Season 2 Finals, NA 9 Jan and Europe 16 Jan 2027.",
-  "source": "Limitless One Piece (tournament list)",
-  "url": "https://onepiece.limitlesstcg.com/tournaments",
-  "date": "Sun 20 Dec 2026"
- },
- {
-  "id": "h2",
   "kind": "collection",
   "game": "Pokémon",
   "importance": "",
-  "title": "Chase cards: Mega Rayquaza still soft, no 20% move",
-  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 141 gold €152.42 vs €174.12 (−12%, same as yesterday); 138 SIR €233.57 vs €251.88 (−7%); 084 €2.51 vs €2.78 (−10%). Under the 20% line, so no signal.",
-  "source": "TCGdex (Cardmarket, read 20 Dec)",
+  "title": "Chase cards: still no 20% move",
+  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 141 gold €150.88 vs €173.57 (−13%); 138 SIR €242.75 vs €251.72 (−4%); 084 €2.49 vs €2.74 (−9%). All under the 20% line, so no signal.",
+  "source": "TCGdex (Cardmarket, read 21 Dec)",
   "url": "https://api.tcgdex.net/v2/en/cards/me06-141",
-  "date": "Sun 20 Dec 2026"
+  "date": "Mon 21 Dec 2026"
+ },
+ {
+  "id": "h2",
+  "kind": "event",
+  "game": "One Piece",
+  "importance": "",
+  "title": "Still no confirmed winners for the 19–20 Dec Regionals",
+  "detail": "Searched again for Monroeville and Melbourne (Oceania) results and found none; Paris and Rungis are also still unconfirmed. Next big dates: Season 2 Finals, NA 9 Jan and Europe 16 Jan 2027.",
+  "source": "Official One Piece Championship 26-27",
+  "url": "https://en.onepiece-cardgame.com/events/2026/championship/",
+  "date": "Mon 21 Dec 2026"
  },
  {
   "id": "h3",
   "kind": "news",
-  "game": "One Piece",
+  "game": "Both",
   "importance": "",
-  "title": "ST-37 / ST-38 starter decks are out; Réunion stock still unconfirmed",
-  "detail": "EN launched 18 Dec and JP 19 Dec, so Calendar now says Released. Miyata Kard Market earlier listed them at €24.90 (about Rs 1,260) with arrival expected 23 Dec; I could not confirm stock today.",
+  "title": "Réunion: Miyata shows no new stock; 6 days left on the island",
+  "detail": "Miyata Kard Market lists no One Piece products today. Pokémon items shown: Elite Trainer Box 30th Anniversary €99.99 (about Rs 5,050) and Obsidian Flames booster €7.99, both sold out with no restock date. ST-37 / ST-38 arrival (expected 23 Dec earlier) still unconfirmed. You leave Réunion on 27 Dec.",
   "source": "Miyata Kard Market",
   "url": "https://miyatakardmarket.re",
-  "date": "Sun 20 Dec 2026"
- },
- {
-  "id": "h4",
-  "kind": "news",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "TCG Pocket: Legend of the Silver Ocean now live",
-  "detail": "Digital only (Lugia ex, Piplup ex), the last themed pack of 2026; went live 15 Dec (PST). Also, Pokémon TCG Live trades credits for 30th Celebration Overnumbered cards from 15 Dec. Not physical cards; secondary source, unconfirmed on pokemon.com.",
-  "source": "PocketGamer / Pikawiz (via search)",
-  "url": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-announced/",
-  "date": "Sun 20 Dec 2026"
+  "date": "Mon 21 Dec 2026"
  }
 ]
