@@ -1,35 +1,13 @@
 [
  {
   "id": "h1",
-  "kind": "collection",
-  "game": "Pokémon",
-  "importance": "",
-  "title": "Chase cards: still no 20% move",
-  "detail": "7-day vs 30-day Cardmarket averages: Mega Rayquaza ex 141 gold €150.88 vs €173.57 (−13%); 138 SIR €242.75 vs €251.72 (−4%); 084 €2.49 vs €2.74 (−9%). All under the 20% line, so no signal.",
-  "source": "TCGdex (Cardmarket, read 21 Dec)",
-  "url": "https://api.tcgdex.net/v2/en/cards/me06-141",
-  "date": "Mon 21 Dec 2026"
- },
- {
-  "id": "h2",
-  "kind": "event",
-  "game": "One Piece",
-  "importance": "",
-  "title": "Still no confirmed winners for the 19–20 Dec Regionals",
-  "detail": "Searched again for Monroeville and Melbourne (Oceania) results and found none; Paris and Rungis are also still unconfirmed. Next big dates: Season 2 Finals, NA 9 Jan and Europe 16 Jan 2027.",
-  "source": "Official One Piece Championship 26-27",
-  "url": "https://en.onepiece-cardgame.com/events/2026/championship/",
-  "date": "Mon 21 Dec 2026"
- },
- {
-  "id": "h3",
   "kind": "news",
   "game": "Both",
   "importance": "",
-  "title": "Réunion: Miyata shows no new stock; 6 days left on the island",
-  "detail": "Miyata Kard Market lists no One Piece products today. Pokémon items shown: Elite Trainer Box 30th Anniversary €99.99 (about Rs 5,050) and Obsidian Flames booster €7.99, both sold out with no restock date. ST-37 / ST-38 arrival (expected 23 Dec earlier) still unconfirmed. You leave Réunion on 27 Dec.",
-  "source": "Miyata Kard Market",
-  "url": "https://miyatakardmarket.re",
-  "date": "Mon 21 Dec 2026"
+  "title": "Quiet day",
+  "detail": "Nothing new since yesterday. Chase cards moved under 20% (Mega Rayquaza ex 141 gold: 7-day €150.16 vs 30-day €172.19, −13%; 138 SIR €238.26 vs €249.31, −4%; Mega Darkrai ex 116 +2%; Mew ex 152 +4%). No confirmed results yet for the 12–13 and 19 Dec One Piece Regionals (Limitless One Piece list still stops in July). Réunion shop pages could not be read today, so no restock confirmed. Next dates: One Piece Season 2 Finals NA 9 Jan, Europe 16 Jan 2027. You leave Réunion on 27 Dec.",
+  "source": "TCGdex (Cardmarket, read 22 Dec)",
+  "url": "https://api.tcgdex.net/v2/en/cards/me06-141",
+  "date": "Tue 22 Dec 2026"
  }
 ]
