@@ -1,27 +1,5 @@
 [
   {
-    "id": "pk-ba",
-    "game": "Pokémon",
-    "name": "Special Event Buenos Aires",
-    "date": "2026-11-14",
-    "when": "Sat 14 Nov 2026",
-    "location": "Argentina",
-    "status": "Done",
-    "result": "Calvin Connor (US) won, 553 players (per Limitless). Deck not checked.",
-    "url": "https://serebii.net/playpokemon/2027/buenosairesspecialevent.shtml"
-  },
-  {
-    "id": "op-bristol",
-    "game": "One Piece",
-    "name": "Regionals Bristol, São Paulo, Niagara Falls and Knoxville",
-    "date": "2026-11-14",
-    "when": "14 Nov or 21–22 Nov 2026 (dates conflict)",
-    "location": "UK · Brazil · Canada · USA",
-    "result": "Bristol organiser page says 21–22 Nov (Ashton Gate); Limitless does not list it. No results found, so unconfirmed whether these ran.",
-    "url": "https://tickets.organizedplay.events/Event/Index/178",
-    "status": "Done"
-  },
-  {
     "id": "pk-laic",
     "game": "Pokémon",
     "name": "Latin America Internationals",
@@ -128,7 +106,7 @@
     "when": "19 Dec 2026",
     "location": "USA · Australia",
     "status": "Done",
-    "result": "Played 19 Dec. Winners not found as of 21 Dec: Limitless's One Piece list is empty and a search returned nothing. Unconfirmed.",
+    "result": "Played 19–20 Dec (Bandai lists Monroeville and Melbourne, 19–20 Dec). Winners not found as of 28 Dec: Limitless's One Piece list still ends 26 Jul. Unconfirmed.",
     "url": "https://onepiece.limitlesstcg.com/tournaments/upcoming"
   },
   {

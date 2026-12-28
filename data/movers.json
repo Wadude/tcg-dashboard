@@ -4,99 +4,69 @@
     "game": "Pokémon",
     "item": "Mega Rayquaza ex 141 gold (Delta Reign)",
     "language": "All",
-    "change": "−13%",
-    "price": "€144.44 (≈ Rs 7,271)",
-    "why": "7-day €150.88 vs 30-day €173.57 (trend €144.44, Cardmarket via TCGdex, read 21 Dec).",
-    "url": "https://api.tcgdex.net/v2/en/cards/me06-141"
-  },
-  {
-    "id": "m-me06-084",
-    "game": "Pokémon",
-    "item": "Mega Rayquaza ex 084 (Delta Reign)",
-    "language": "All",
-    "change": "−9%",
-    "price": "€2.31 (≈ Rs 116)",
-    "why": "7-day €2.49 vs 30-day €2.74 (trend €2.31, Cardmarket via TCGdex, read 21 Dec).",
-    "url": "https://api.tcgdex.net/v2/en/cards/me06-084"
-  },
-  {
-    "id": "m-me05-116",
-    "game": "Pokémon",
-    "item": "Mega Darkrai ex 116 (Pitch Black)",
-    "language": "All",
-    "change": "−6%",
-    "price": "€154.31 (≈ Rs 7,768)",
-    "why": "7-day €154.73 vs 30-day €164.93 (trend €154.31, Cardmarket via TCGdex, read 21 Dec).",
-    "url": "https://api.tcgdex.net/v2/en/cards/me05-116"
+    "change": "−5%",
+    "price": "€150.05 (≈ Rs 7,615)",
+    "why": "7-day €159.61 vs 30-day €167.43 (trend €150.05, Cardmarket via TCGdex, read 28 Dec).",
+    "url": "https://api.tcgdex.net/v2/en/cards/ME06-141"
   },
   {
     "id": "m-me06-138",
     "game": "Pokémon",
     "item": "Mega Rayquaza ex 138 SIR (Delta Reign)",
     "language": "All",
-    "change": "−4%",
-    "price": "€236.59 (≈ Rs 11,910)",
-    "why": "7-day €242.75 vs 30-day €251.72 (trend €236.59, Cardmarket via TCGdex, read 21 Dec).",
-    "url": "https://api.tcgdex.net/v2/en/cards/me06-138"
+    "change": "−5%",
+    "price": "€235.07 (≈ Rs 11,930)",
+    "why": "7-day €232.11 vs 30-day €243.65 (trend €235.07, Cardmarket via TCGdex, read 28 Dec).",
+    "url": "https://api.tcgdex.net/v2/en/cards/ME06-138"
+  },
+  {
+    "id": "m-me06-084",
+    "game": "Pokémon",
+    "item": "Mega Rayquaza ex 084 (Delta Reign)",
+    "language": "All",
+    "change": "−11%",
+    "price": "€2.23 (≈ Rs 113)",
+    "why": "7-day €2.26 vs 30-day €2.53 (trend €2.23, Cardmarket via TCGdex, read 28 Dec).",
+    "url": "https://api.tcgdex.net/v2/en/cards/ME06-084"
+  },
+  {
+    "id": "m-me05-116",
+    "game": "Pokémon",
+    "item": "Mega Darkrai ex 116 (Pitch Black)",
+    "language": "All",
+    "change": "+1%",
+    "price": "€160.33 (≈ Rs 8,137)",
+    "why": "7-day €162.39 vs 30-day €160.39 (trend €160.33, Cardmarket via TCGdex, read 28 Dec).",
+    "url": "https://api.tcgdex.net/v2/en/cards/ME05-116"
   },
   {
     "id": "m-30th-152",
     "game": "Pokémon",
     "item": "Mew ex 152 SIR (30th Celebration)",
     "language": "All",
-    "change": "+4%",
-    "price": "€78.34 (≈ Rs 3,944)",
-    "why": "7-day €77.55 vs 30-day €74.25 (trend €78.34, Cardmarket via TCGdex, read 21 Dec).",
+    "change": "−1%",
+    "price": "€75.71 (≈ Rs 3,842)",
+    "why": "7-day €73.56 vs 30-day €74.65 (trend €75.71, Cardmarket via TCGdex, read 28 Dec).",
     "url": "https://api.tcgdex.net/v2/en/cards/30th-152"
   },
   {
-    "id": "m-30th-153",
+    "id": "m-30th-150",
     "game": "Pokémon",
-    "item": "Sylveon ex 153 (30th Celebration)",
+    "item": "Pikachu ex 150 (30th Celebration)",
     "language": "All",
-    "change": "+3%",
-    "price": "€30.82 (≈ Rs 1,551)",
-    "why": "7-day €30.02 vs 30-day €29.06 (trend €30.82, Cardmarket via TCGdex, read 21 Dec).",
-    "url": "https://api.tcgdex.net/v2/en/cards/30th-153"
-  },
-  {
-    "id": "m-op-eb02",
-    "game": "One Piece",
-    "item": "EB-02 booster box (Japanese)",
-    "language": "JP",
-    "change": "−44%",
-    "price": "$100 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). Thin: 6 sales over 56 days, median dated 4 Dec. Last week's edition showed $157, so treat as unreliable.",
-    "url": "https://opboxindex.com/"
-  },
-  {
-    "id": "m-prb-01",
-    "game": "One Piece",
-    "item": "PRB-01 booster box (Japanese)",
-    "language": "JP",
-    "change": "−30%",
-    "price": "$105 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). Thin: 9 sales over 56 days, median dated 1 Dec (old).",
-    "url": "https://opboxindex.com/"
-  },
-  {
-    "id": "m-op-05",
-    "game": "One Piece",
-    "item": "OP-05 booster box (Japanese)",
-    "language": "JP",
-    "change": "−26%",
-    "price": "$129 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). 12 sales over 56 days, median dated 19 Dec.",
-    "url": "https://opboxindex.com/"
+    "change": "−6%",
+    "price": "€40.98 (≈ Rs 2,080)",
+    "why": "7-day €39.66 vs 30-day €42.28 (trend €40.98, Cardmarket via TCGdex, read 28 Dec).",
+    "url": "https://api.tcgdex.net/v2/en/cards/30th-150"
   },
   {
     "id": "m-op-18",
     "game": "One Piece",
     "item": "OP-18 booster box (Japanese)",
     "language": "JP",
-    "change": "−23%",
-    "price": "$73 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). 76 sales over 28 days, median dated 21 Dec. Cheapest of the current boxes.",
+    "change": "−16.9%",
+    "price": "$69 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). 72 sales over 28 days, median dated 27 Dec.",
     "url": "https://opboxindex.com/"
   },
   {
@@ -104,9 +74,9 @@
     "game": "One Piece",
     "item": "OP-17 booster box (Japanese)",
     "language": "JP",
-    "change": "−22%",
-    "price": "$79 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). 61 sales over 28 days, median dated 20 Dec.",
+    "change": "−10.1%",
+    "price": "$80 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). 58 sales over 28 days, median dated 27 Dec.",
     "url": "https://opboxindex.com/"
   },
   {
@@ -114,29 +84,9 @@
     "game": "One Piece",
     "item": "OP-13 booster box (Japanese)",
     "language": "JP",
-    "change": "−21%",
-    "price": "$100 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). 25 sales over 28 days, median dated 19 Dec.",
-    "url": "https://opboxindex.com/"
-  },
-  {
-    "id": "m-eb-05",
-    "game": "One Piece",
-    "item": "EB-05 booster box (Japanese)",
-    "language": "JP",
-    "change": "−20%",
-    "price": "$86 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). 39 sales over 28 days, median dated 20 Dec.",
-    "url": "https://opboxindex.com/"
-  },
-  {
-    "id": "m-op-09",
-    "game": "One Piece",
-    "item": "OP-09 booster box (Japanese)",
-    "language": "JP",
-    "change": "−17%",
-    "price": "$90 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). 16 sales over 28 days, median dated 18 Dec.",
+    "change": "−12.8%",
+    "price": "$109 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). 15 sales over 35 days, median dated 18 Dec.",
     "url": "https://opboxindex.com/"
   },
   {
@@ -144,9 +94,49 @@
     "game": "One Piece",
     "item": "OP-16 booster box (Japanese)",
     "language": "JP",
-    "change": "−14%",
-    "price": "$83 (USD, not converted)",
-    "why": "eBay sold median, 4-week change, per opboxindex (21 Dec). 12 sales over 49 days, median dated 19 Dec.",
+    "change": "−11.5%",
+    "price": "$85 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). 11 sales over 56 days, median dated 21 Dec.",
+    "url": "https://opboxindex.com/"
+  },
+  {
+    "id": "m-op-09",
+    "game": "One Piece",
+    "item": "OP-09 booster box (Japanese)",
+    "language": "JP",
+    "change": "−17.4%",
+    "price": "$90 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). 16 sales over 35 days, median dated 18 Dec.",
+    "url": "https://opboxindex.com/"
+  },
+  {
+    "id": "m-op-15",
+    "game": "One Piece",
+    "item": "OP-15 booster box (Japanese)",
+    "language": "JP",
+    "change": "−6.7%",
+    "price": "$84 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). 8 sales over 56 days, median dated 26 Dec.",
+    "url": "https://opboxindex.com/"
+  },
+  {
+    "id": "m-op-10",
+    "game": "One Piece",
+    "item": "OP-10 booster box (Japanese)",
+    "language": "JP",
+    "change": "+6.4%",
+    "price": "$100 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). Thin: 6 sales over 56 days, median dated 1 Dec.",
+    "url": "https://opboxindex.com/"
+  },
+  {
+    "id": "m-op-01",
+    "game": "One Piece",
+    "item": "OP-01 booster box (Japanese)",
+    "language": "JP",
+    "change": "+2.1%",
+    "price": "$247 (USD, not converted)",
+    "why": "eBay sold median, 4-week change, per opboxindex (28 Dec). Thin: 7 sales over 56 days, median dated 21 Dec.",
     "url": "https://opboxindex.com/"
   }
 ]

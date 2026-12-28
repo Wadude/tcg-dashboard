@@ -1,100 +1,107 @@
 [
- {
-  "id": "pk-dragapult",
-  "game": "Pokémon",
-  "deck": "Dragapult ex",
-  "share": 0.3302,
-  "key_cards": "Dragapult ex, Drakloak, Dreepy"
- },
- {
-  "id": "pk-basicbox",
-  "game": "Pokémon",
-  "deck": "Basic Box (Ogerpon / Clefairy)",
-  "share": 0.1183,
-  "key_cards": "Teal Mask Ogerpon ex, Lillie's Clefairy ex"
- },
- {
-  "id": "pk-slowking",
-  "game": "Pokémon",
-  "deck": "Slowking Seek Inspiration",
-  "share": 0.0741,
-  "key_cards": "Slowking. Won Gdańsk on 31 Oct."
- },
- {
-  "id": "pk-zoroark",
-  "game": "Pokémon",
-  "deck": "N's Zoroark ex",
-  "share": 0.0723,
-  "key_cards": "N's Zoroark ex"
- },
- {
-  "id": "pk-excadrill",
-  "game": "Pokémon",
-  "deck": "Mega Excadrill ex",
-  "share": 0.0633,
-  "key_cards": "Mega Excadrill ex"
- },
- {
-  "id": "pk-crustle",
-  "game": "Pokémon",
-  "deck": "Crustle Mysterious Rock Inn",
-  "share": 0.0494,
-  "key_cards": "Crustle"
- },
- {
-  "id": "pk-hydrapple",
-  "game": "Pokémon",
-  "deck": "Hydrapple ex",
-  "share": 0.0554,
-  "key_cards": "Hydrapple ex"
- },
- {
-  "id": "pk-festival",
-  "game": "Pokémon",
-  "deck": "Festival Lead",
-  "share": 0.0333,
-  "key_cards": "Dipplin, Thwackey"
- },
- {
-  "id": "pk-alakazam",
-  "game": "Pokémon",
-  "deck": "Alakazam Powerful Hand",
-  "share": 0.0415,
-  "key_cards": "Alakazam"
- },
- {
-  "id": "pk-rayquaza",
-  "game": "Pokémon",
-  "deck": "Mega Rayquaza ex",
-  "share": 0.0222,
-  "key_cards": "Mega Rayquaza ex (ME06)"
- },
- {
-  "id": "pk-dhelmise",
-  "game": "Pokémon",
-  "deck": "Dhelmise Hide n' Sneak",
-  "share": 0.0174,
-  "key_cards": "Dhelmise, Banette"
- },
- {
-  "id": "pk-lucario",
-  "game": "Pokémon",
-  "deck": "Mega Lucario ex",
-  "share": 0.0177,
-  "key_cards": "Mega Lucario ex"
- },
- {
-  "id": "op-xebec",
-  "game": "One Piece",
-  "deck": "Blue Rocks D. Xebec",
-  "share": 0.307,
-  "key_cards": "Most-played leader at Oklahoma City (21–22 Nov, 969 players). Single event, reported by Thornberry Media. Limitless still has no One Piece data after July."
- },
- {
-  "id": "op-luffy",
-  "game": "One Piece",
-  "deck": "Red/Green Luffy (OP13-001)",
-  "share": 0.269,
-  "key_cards": "26.9% of the Oklahoma City field but all 8 of the top 8. Jewelry Bonney (EB05-001) can't be played with this leader from 27 Nov. Single event, reported."
- }
+  {
+    "id": "pk-dragapult",
+    "game": "Pokémon",
+    "deck": "Dragapult ex",
+    "share": 0.3302,
+    "key_cards": "Dragapult ex, Drakloak, Dreepy"
+  },
+  {
+    "id": "pk-basicbox",
+    "game": "Pokémon",
+    "deck": "Basic Box (Ogerpon / Clefairy)",
+    "share": 0.1183,
+    "key_cards": "Teal Mask Ogerpon ex, Lillie's Clefairy ex"
+  },
+  {
+    "id": "pk-slowking",
+    "game": "Pokémon",
+    "deck": "Slowking Seek Inspiration",
+    "share": 0.0741,
+    "key_cards": "Slowking. Won Gdańsk on 31 Oct."
+  },
+  {
+    "id": "pk-zoroark",
+    "game": "Pokémon",
+    "deck": "N's Zoroark ex",
+    "share": 0.0723,
+    "key_cards": "N's Zoroark ex"
+  },
+  {
+    "id": "pk-excadrill",
+    "game": "Pokémon",
+    "deck": "Mega Excadrill ex",
+    "share": 0.0633,
+    "key_cards": "Mega Excadrill ex"
+  },
+  {
+    "id": "pk-crustle",
+    "game": "Pokémon",
+    "deck": "Crustle Mysterious Rock Inn",
+    "share": 0.0494,
+    "key_cards": "Crustle"
+  },
+  {
+    "id": "pk-hydrapple",
+    "game": "Pokémon",
+    "deck": "Hydrapple ex",
+    "share": 0.0554,
+    "key_cards": "Hydrapple ex"
+  },
+  {
+    "id": "pk-festival",
+    "game": "Pokémon",
+    "deck": "Festival Lead",
+    "share": 0.0333,
+    "key_cards": "Dipplin, Thwackey"
+  },
+  {
+    "id": "pk-alakazam",
+    "game": "Pokémon",
+    "deck": "Alakazam Powerful Hand",
+    "share": 0.0415,
+    "key_cards": "Alakazam"
+  },
+  {
+    "id": "pk-rayquaza",
+    "game": "Pokémon",
+    "deck": "Mega Rayquaza ex",
+    "share": 0.0222,
+    "key_cards": "Mega Rayquaza ex (ME06)"
+  },
+  {
+    "id": "pk-dhelmise",
+    "game": "Pokémon",
+    "deck": "Dhelmise Hide n' Sneak",
+    "share": 0.0174,
+    "key_cards": "Dhelmise, Banette"
+  },
+  {
+    "id": "pk-lucario",
+    "game": "Pokémon",
+    "deck": "Mega Lucario ex",
+    "share": 0.0177,
+    "key_cards": "Mega Lucario ex"
+  },
+  {
+    "id": "pk-honchkrow",
+    "game": "Pokémon",
+    "deck": "Rocket's Honchkrow",
+    "share": 0.0147,
+    "key_cards": "Rocket's Honchkrow"
+  },
+  {
+    "id": "op-xebec",
+    "game": "One Piece",
+    "deck": "Blue Rocks D. Xebec",
+    "share": 0.307,
+    "key_cards": "Most-played leader at Oklahoma City (21–22 Nov, 969 players). Single event, reported by Thornberry Media. Limitless still has no One Piece data after July."
+  },
+  {
+    "id": "op-luffy",
+    "game": "One Piece",
+    "deck": "Red/Green Luffy (OP13-001)",
+    "share": 0.269,
+    "key_cards": "26.9% of the Oklahoma City field but all 8 of the top 8. Jewelry Bonney (EB05-001) can't be played with this leader from 27 Nov. Single event, reported."
+  }
 ]
